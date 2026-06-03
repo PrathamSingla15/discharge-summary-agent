@@ -1,0 +1,2691 @@
+{
+  "sections": {
+    "demographics.name": {
+      "section": "demographics.name",
+      "kind": "scalar",
+      "items": [
+        {
+          "status": "kept",
+          "key": "demographics.name",
+          "draft_value": "",
+          "reviewer_value": "",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged"
+    },
+    "demographics.age": {
+      "section": "demographics.age",
+      "kind": "scalar",
+      "items": [
+        {
+          "status": "kept",
+          "key": "demographics.age",
+          "draft_value": "",
+          "reviewer_value": "",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged"
+    },
+    "demographics.sex": {
+      "section": "demographics.sex",
+      "kind": "scalar",
+      "items": [
+        {
+          "status": "kept",
+          "key": "demographics.sex",
+          "draft_value": "she",
+          "reviewer_value": "she",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged"
+    },
+    "demographics.mrn": {
+      "section": "demographics.mrn",
+      "kind": "scalar",
+      "items": [
+        {
+          "status": "kept",
+          "key": "demographics.mrn",
+          "draft_value": "",
+          "reviewer_value": "",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged"
+    },
+    "demographics.weight": {
+      "section": "demographics.weight",
+      "kind": "scalar",
+      "items": [
+        {
+          "status": "kept",
+          "key": "demographics.weight",
+          "draft_value": "71kg",
+          "reviewer_value": "71kg",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged"
+    },
+    "admission_date": {
+      "section": "admission_date",
+      "kind": "scalar",
+      "items": [
+        {
+          "status": "kept",
+          "key": "admission_date",
+          "draft_value": "06-2-26",
+          "reviewer_value": "06-2-26",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged"
+    },
+    "discharge_date": {
+      "section": "discharge_date",
+      "kind": "scalar",
+      "items": [
+        {
+          "status": "kept",
+          "key": "discharge_date",
+          "draft_value": "",
+          "reviewer_value": "",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged"
+    },
+    "discharge_condition": {
+      "section": "discharge_condition",
+      "kind": "scalar",
+      "items": [
+        {
+          "status": "kept",
+          "key": "discharge_condition",
+          "draft_value": "Hemodynamically stable",
+          "reviewer_value": "Hemodynamically stable",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged"
+    },
+    "principal_diagnoses": {
+      "section": "principal_diagnoses",
+      "kind": "list",
+      "items": [
+        {
+          "status": "kept",
+          "key": "acute gastroenteritis with dehydration",
+          "draft_value": "ACUTE GASTROENTERITIS WITH DEHYDRATION",
+          "reviewer_value": "Acute gastroenteritis with dehydration",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged (1 kept)"
+    },
+    "secondary_diagnoses": {
+      "section": "secondary_diagnoses",
+      "kind": "list",
+      "items": [
+        {
+          "status": "kept",
+          "key": "urinary tract infection",
+          "draft_value": "URINARY TRACT INFECTION",
+          "reviewer_value": "Urinary tract infection",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged (1 kept)"
+    },
+    "hospital_course": {
+      "section": "hospital_course",
+      "kind": "list",
+      "items": [
+        {
+          "status": "modified",
+          "key": "urine routine showed ketone bodies + 10-12/hpf of pus cells 15-20/hpf of epithel",
+          "draft_value": "Urine routine showed ketone bodies(+), 10-12/hpf of pus cells, 15-20/hpf of epithelial cells with presence of bacteria",
+          "reviewer_value": "Urine routine: ketone bodies (+), pus cells 10-12/hpf, epithelial cells 15-20/hpf, bacteria present.",
+          "similarity": 0.8333333333333334,
+          "value_edit_distance": 49,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "repeat serum creatinine 1.17 mg/dl done was normal",
+          "draft_value": "Repeat Serum Creatinine (1.17 mg/dl) done was normal",
+          "reviewer_value": "Repeat Serum Creatinine 1.17 mg/dL (normal).",
+          "similarity": 1.0,
+          "value_edit_distance": 11,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "temperature spike at 2 81 pm 102.2 f hr 135 bpm spo2 87.4% bp 130 mmhg",
+          "draft_value": "Temperature spike at 2:81 pm: 102.2°F, HR 135 bpm, SpO2 87.4%, BP 130 mmHg",
+          "reviewer_value": "Temperature spike at 2:81 PM: 102.2°F, HR 135 bpm, SpO2 87.4%, BP 130 mmHg.",
+          "similarity": 0.875,
+          "value_edit_distance": 1,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "ct kub plain findings bilateral perinephric fat plane stranding both kidneys mil",
+          "draft_value": "CT KUB (plain) findings: bilateral perinephric fat plane stranding; both kidneys mildly bulky; tiny 1-2mm calculus in left lower pole; mild bilateral pararenal fascial thickening; liver enlarged (20.0 cm); conglomerated calculus in neck of gallbladder ~1.4 cm; minimal ascites; bilateral mild pleural effusion with underlying subsegmental lung consolidation",
+          "reviewer_value": "CT KUB (plain) findings: bilateral perinephric fat plane stranding; both kidneys mildly bulky; tiny 1-2 mm calculus in left lower pole; mild bilateral pararenal fascial thickening; liver enlarged (20.0 cm); conglomerated calculus in neck of gallbladder ~1.4 cm; minimal ascites; bilateral mild pleural effusion with underlying subsegmental lung consolidation.",
+          "similarity": 0.8809523809523809,
+          "value_edit_distance": 2,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "ct kub impression features likely suggestive of acute pyelonephritis tiny left r",
+          "draft_value": "CT KUB impression: features likely suggestive of acute pyelonephritis; tiny left renal calyceal calculus; hepatomegaly; cholelithiasis without cholecystitis; minimal ascites; bilateral mild pleural effusion with underlying subsegmental lung consolidation",
+          "reviewer_value": "CT KUB impression: features likely suggestive of acute pyelonephritis; tiny left renal calyceal calculus; hepatomegaly; cholelithiasis without cholecystitis; minimal ascites; bilateral mild pleural effusion with underlying subsegmental lung consolidation.",
+          "similarity": 0.9285714285714286,
+          "value_edit_distance": 1,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "urine routine result ph 5.5 pale yellow slightly turbid sg 1.015 albumin present",
+          "draft_value": "Urine routine result: pH 5.5, pale yellow, slightly turbid, SG 1.015; albumin present +; sugar present 1.5%; ketone bodies present +; pus cells 4-5/hpf; epithelial cells 1-2/hpf; RBCs 2-3/hpf; nitrite absent; bacteria absent; amorphous urates present",
+          "reviewer_value": "Urine routine: pH 5.5, pale yellow, slightly turbid, SG 1.015; albumin present +; sugar present 1.5%; ketone bodies present +; pus cells 4-5/hpf; epithelial cells 1-2/hpf; RBCs 2-3/hpf; nitrite absent; bacteria absent; amorphous urates present.",
+          "similarity": 0.9333333333333333,
+          "value_edit_distance": 8,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "abg result ph 7.38 pco2 32.00 mmhg po2 72 mmhg na+ 114 mmol/l k+ 2.65 mmol/l cl-",
+          "draft_value": "ABG result: pH 7.38; pCO2 32.00 mmHg; pO2 72 mmHg; Na+ 114 mmol/L; K+ 2.65 mmol/L; Cl- 83 mmol/L; cCalcium 0.71 mmol/L; HCT 36%; Hb 11.80 g/dL; SO2(C) 94.20%; HCO3 19.20 mmol/L; BE -5.80 mmol/L; Lactate 0.80 mmol/L",
+          "reviewer_value": "Arterial Blood Gas: pH 7.38; pCO2 32.00 mmHg; pO2 72 mmHg; Na+ 114 mmol/L; K+ 2.65 mmol/L; Cl- 83 mmol/L; cCalcium 0.71 mmol/L; HCT 36%; Hb 11.80 g/dL; SO2(C) 94.20%; HCO3 19.20 mmol/L; BE -5.80 mmol/L; Lactate 0.80 mmol/L.",
+          "similarity": 0.8285714285714286,
+          "value_edit_distance": 16,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "cbc result hb 12.0 gm/dl total count 6680 cells/cumm neutrophils 79.1% lymphocyt",
+          "draft_value": "CBC result: Hb 12.0 gm/dl; total count 6680 cells/cumm; neutrophils 79.1%; lymphocytes 12.1%; monocytes 7.9%; eosinophils 0.6%; basophils 0.3%; platelet count 1.80 Lakhs/cumm; RBC 4.57 mill/cumm; PCV 35.9%; MCV 78.6 fl; MCH 26.3 pg; MCHC 33.4 g/dl; RDW-CV 12.2%; MPV 10.9 fL",
+          "reviewer_value": "CBC: Hb 12.0 g/dL; total count 6680 cells/cumm; neutrophils 79.1%; lymphocytes 12.1%; monocytes 7.9%; eosinophils 0.6%; basophils 0.3%; platelet count 1.80 Lakhs/cumm; RBC 4.57 mill/cumm; PCV 35.9%; MCV 78.6 fL; MCH 26.3 pg; MCHC 33.4 g/dL; RDW-CV 12.2%; MPV 10.9 fL.",
+          "similarity": 0.926829268292683,
+          "value_edit_distance": 9,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "widal test salmonella typhi o positive 1 160 dilutions salmonella typhi h positi",
+          "draft_value": "Widal test: Salmonella typhi O positive 1:160 dilutions; Salmonella typhi H positive 1:80 dilutions; Salmonella paratyphi AH negative 1:20 dilutions; Salmonella paratyphi BH negative 1:20 dilutions",
+          "reviewer_value": "Widal test: Salmonella typhi O positive 1:160; Salmonella typhi H positive 1:80; Salmonella paratyphi AH negative 1:20; Salmonella paratyphi BH negative 1:20.",
+          "similarity": 0.8823529411764706,
+          "value_edit_distance": 40,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "urine routine second ph 5.5 yellow turbid sg 1.025 albumin present ++ sugar pres",
+          "draft_value": "Urine routine (second): pH 5.5, yellow, turbid, SG 1.025; albumin present ++; sugar present 1.0%; ketone bodies present +++; bile salt present; bile pigment present; pus cells 3-4/hpf; epithelial cells 2-3/hpf; RBCs 2-3/hpf; nitrite absent; bacteria absent; granular cast present",
+          "reviewer_value": "Urine routine (second): pH 5.5, yellow, turbid, SG 1.025; albumin present ++; sugar present 1.0%; ketone bodies present +++; bile salt present; bile pigment present; pus cells 3-4/hpf; epithelial cells 2-3/hpf; RBCs 2-3/hpf; nitrite absent; bacteria absent; granular cast present.",
+          "similarity": 0.9666666666666667,
+          "value_edit_distance": 1,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "echocardiogram findings normal lv systolic function lvef 60% ar/mr trivial tr mi",
+          "draft_value": "Echocardiogram findings: normal LV systolic function; LVEF 60%; AR/MR trivial; TR mild; no clot/vegetation; no definite RWMA; sinus tachycardia HR 149 bpm; IVC 12/6 mm normal collapsing; TR gradient 28 mmHg",
+          "reviewer_value": "Echocardiogram: normal LV systolic function; LVEF 60%; AR/MR trivial; TR mild; no clot/vegetation; no definite RWMA; sinus tachycardia HR 149 bpm; IVC 12/6 mm normal collapsing; TR gradient 28 mmHg.",
+          "similarity": 0.8928571428571429,
+          "value_edit_distance": 10,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "cbc result further repeat hb 13.4 gm/dl total count 7820 cells/cumm neutrophils ",
+          "draft_value": "CBC result (further repeat): Hb 13.4 gm/dl; total count 7820 cells/cumm; neutrophils 72.6%; lymphocytes 13.0%; monocytes 10.8%; eosinophils 3.1%; basophils 0.4%; platelet count 1.28 Lakhs/cumm; RBC 4.01 mill/cumm; PCV 32.1%; MCV 80.0 fl; MCH 25.9 pg; MCHC 32.4 g/dl; RDW-CV 12.9%; MPV 10.6 fL; manual platelet count done",
+          "reviewer_value": "CBC (further): Hb 13.4 g/dL; total count 7820 cells/cumm; neutrophils 72.6%; lymphocytes 13.0%; monocytes 10.8%; eosinophils 3.1%; basophils 0.4%; platelet count 1.28 Lakhs/cumm; RBC 4.01 mill/cumm; PCV 32.1%; MCV 80.0 fL; MCH 25.9 pg; MCHC 32.4 g/dL; RDW-CV 12.9%; MPV 10.6 fL.",
+          "similarity": 0.8863636363636364,
+          "value_edit_distance": 42,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "modified",
+          "key": "cbc result further hb 10.7 gm/dl total count 11560 cells/cumm neutrophils 83.9% ",
+          "draft_value": "CBC result (further): Hb 10.7 gm/dl; total count 11560 cells/cumm; neutrophils 83.9%; lymphocytes 9.2%; monocytes 6.4%; eosinophils 0.3%; basophils 0.2%; platelet count 1.60 Lakhs/cumm; RBC 4.13 mill/cumm; PCV 32.4%; MCV 78.5 fl; MCH 25.9 pg; MCHC 33.0 g/dl; RDW-CV 13.2%; MPV 10.6 fL",
+          "reviewer_value": "CBC (further repeat): Hb 10.7 g/dL; total count 11560 cells/cumm; neutrophils 83.9%; lymphocytes 9.2%; monocytes 6.4%; eosinophils 0.3%; basophils 0.2%; platelet count 1.60 Lakhs/cumm; RBC 4.13 mill/cumm; PCV 32.4%; MCV 78.5 fL; MCH 25.9 pg; MCHC 33.0 g/dL; RDW-CV 13.2%; MPV 10.6 fL.",
+          "similarity": 0.9069767441860465,
+          "value_edit_distance": 14,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient presented with multiple episodes of loose stools 2-3 episodes of vomitin",
+          "draft_value": "Patient presented with multiple episodes of loose stools, 2-3 episodes of vomiting, fatigue since 3 days and fever since yesterday",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "initially treated at local clinic prior to admission",
+          "draft_value": "Initially treated at local clinic prior to admission",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient admitted to ward after evaluation",
+          "draft_value": "Patient admitted to ward after evaluation",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "initial investigations showed normal cbc",
+          "draft_value": "Initial investigations showed normal CBC",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "serum creatinine elevated at 1.65 mg/dl",
+          "draft_value": "Serum creatinine elevated at 1.65 mg/dl",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "serum electrolytes showed low serum sodium 128.00 mmol/l",
+          "draft_value": "Serum electrolytes showed low serum sodium (128.00 mmol/L)",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "urine culture and sensitivity sent report awaited",
+          "draft_value": "Urine culture and sensitivity sent — report awaited",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "treated with iv fluids iv antibiotics iv ppi s iv antiemetics and other supporti",
+          "draft_value": "Treated with IV fluids, IV antibiotics, IV PPI's, IV antiemetics and other supportive measures",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg abdomen and pelvis showed grade-i fatty liver changes and mildly edematous p",
+          "draft_value": "USG abdomen and pelvis showed Grade-I fatty liver changes and mildly edematous part of ascending colon up to the hepatic flexure — could represent colitis",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tsh and free t4 done were normal",
+          "draft_value": "TSH and Free T4 done were normal",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "stool routine showed 2-3/hpf of red blood cells plenty/hpf of pus cells",
+          "draft_value": "Stool routine showed 2-3/hpf of red blood cells, plenty/hpf of pus cells",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient advised to stay back for further management but attenders not willing di",
+          "draft_value": "Patient advised to stay back for further management but attenders not willing; discharged at request",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "on arrival to er bp 87/50 pulse 116 b/m rr 226 b/m temp 98 f blood glucose 443 m",
+          "draft_value": "On arrival to ER: BP 87/50, Pulse 116 b/m, RR 226 b/m, Temp 98°F, Blood Glucose 443 mg/dl, GCS 15/15, SaO2 on air 96%, Pain score 11/10",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "iv cannulation done in left hand 20g in er",
+          "draft_value": "IV cannulation done in left hand 20g in ER",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "er investigations ordered cbc count se abg urine ecg",
+          "draft_value": "ER investigations ordered: CBC count, SE, ABG, urine, ECG",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "er medication illegible pam 100g/iv given at 6 11pm",
+          "draft_value": "ER medication: [ILLEGIBLE] PAM 100g/IV given at 6:11PM",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "er medication illegible emeset mg/iv given at 6 11pm",
+          "draft_value": "ER medication: [ILLEGIBLE] EMESET mg/IV given at 6:11PM",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient advised admission to ward/icu gpicu from er",
+          "draft_value": "Patient advised admission to ward/ICU GPICU from ER",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "nursing assessment on admission temp 99 f pulse 116 b/min resp 22 b/min bp 87/50",
+          "draft_value": "Nursing assessment on admission: Temp 99°F, Pulse 116 b/min, Resp 22 b/min, BP 87/50, SPO2 98, GRBS 448",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient received to casualty with complaints of fever and general weakness iv ca",
+          "draft_value": "Patient received to casualty with complaints of fever and general weakness; IV cannulation done on 18G hand; IV medications given; ECG done; blood and urine sent to lab; admitted to HDU",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "at 10pm on 27/2/26 patient had one episode of chills and tachycardia tachypnea i",
+          "draft_value": "At 10pm on 27/2/26: patient had one episode of chills and Tachycardia, Tachypnea; informed to Dr; Inj Paracetol 500+3mg NAS =5ml IV given as per advice",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "at 12 am on 2/2/26 patient had a fever spike temp 103 inj-pct 1gm given as per a",
+          "draft_value": "At 12 AM on 2/2/26: patient had a fever spike Temp 103; Inj-PCT 1gm given as per advice",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "iv medications given inj-emeset 4mg inj-pan 40mg inj-meropenem 1gm inj-heppy nas",
+          "draft_value": "IV medications given: Inj-Emeset 4mg, Inj-PAN 40mg, Inj-Meropenem 1gm, Inj-Heppy Nase plus",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "ct kub cancelled due to night shift and patient s condition",
+          "draft_value": "CT KUB cancelled due to night shift and patient's condition",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "on 28/2/26 morning vitals bp 120/80 mmhg spo2 98% hr 65 b/m rr 20 b/m",
+          "draft_value": "On 28/2/26 morning: vitals BP 120/80 mmHg, SpO2 98%, HR 65 b/m, RR 20 b/m",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient had hypotension at 9pm ivf ns 300ml bolus given as per advice",
+          "draft_value": "Patient had hypotension at 9pm; IVF NS 300ml bolus given as per advice",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient had chills ivf tramadol 2ml + 3ml ns 5ml iv given as per advice patient ",
+          "draft_value": "Patient had chills; IVF tramadol 2ml + 3ml NS = 5ml IV given as per advice; patient had sudden desaturation and O2 mask connected",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "foley s catheterization done as per advice",
+          "draft_value": "Foley's catheterization done as per advice",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "inj sodabicarbonate 25 ml ns 2 cycles given as per advice",
+          "draft_value": "Inj Sodabicarbonate 25 ml & NS 2 cycles given as per advice",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "ivf ns/rl 150ml/hr commenced",
+          "draft_value": "IVF NS/RL @ 150ml/hr commenced",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "temperature 99.1 f noted at 6 15pm sponge bath given informed to duty doctor",
+          "draft_value": "Temperature 99.1°F noted at 6:15PM; sponge bath given; informed to duty doctor",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "at 2 50pm patient temperature 102 f inj pct 1gm iv q6h given as per advice",
+          "draft_value": "At 2:50pm: patient temperature 102°F; Inj PCT 1gm, IV, q6h given as per advice",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg abdomen pelvis done at 3 55pm report awaited",
+          "draft_value": "USG Abdomen & Pelvis done at 3:55pm; report awaited",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "urine routine cbc sr. creatinine and sr. sodium sent to lab report awaited",
+          "draft_value": "Urine Routine, CBC, Sr. Creatinine and Sr. Sodium sent to lab; report awaited",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "blood and urine culture sent due to fever spike",
+          "draft_value": "Blood and urine culture sent due to fever spike",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "blood culture and urine culture sent to lab",
+          "draft_value": "Blood culture and urine culture sent to lab",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "ct kub ordered ct kub bill paid ct scan due",
+          "draft_value": "CT KUB ordered; CT KUB bill paid; CT scan due",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "inj meromac 4gm atd iv given as per chart",
+          "draft_value": "Inj Meromac 4gm (ATD) IV given as per chart",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "urology opinion sought",
+          "draft_value": "Urology opinion sought",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg abdomen pelvis bedside findings liver enlarged 17cm with diffuse grade 1 fat",
+          "draft_value": "USG Abdomen & Pelvis (bedside) findings: Liver enlarged (17cm) with diffuse grade 1 fatty infiltration; gallbladder with conglomerated calculus 13mm; both kidneys mildly bulky; minimal ascites; minimal right pleural effusion with underlying subsegmental lung consolidation",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg impression mild hepatomegaly with grade 1 fatty infiltration cholelithiasis ",
+          "draft_value": "USG impression: Mild hepatomegaly with grade 1 fatty infiltration; Cholelithiasis without cholecystitis; Mildly bulky bilateral kidneys — suggested RFT correlation towards pyelonephritis; Minimal ascites; Minimal right pleural effusion with underlying subsegmental lung consolidation",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "urine culture and sensitivity result no significant bacteriuria colony count les",
+          "draft_value": "Urine culture and sensitivity result: No significant bacteriuria; colony count less than 10,000 CFU/ML",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "biochemistry result serum creatinine 0.65 mg/dl rbs 496.00 mg/dl s.sodium 127.00",
+          "draft_value": "Biochemistry result: Serum creatinine 0.65 mg/dL; RBS 496.00 mg/dl; S.Sodium 127.00 mmol/L; S.Potassium 3.64 mmol/L; S.Chloride 84.90 mmol/L",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "cbc result repeat hb 11.4 gm/dl total wbc 7160 cells/cmm neutrophils 70% lymphoc",
+          "draft_value": "CBC result (repeat): Hb 11.4 gm/dL; total WBC 7160 cells/cmm; neutrophils 70%; lymphocytes 17%; eosinophils 1%; monocytes 4%; basophil 0%; PCV 32.8%; RBC 4.25 million/cmm; MCV 77.2 fL; MCH 26.8 pg; MCHC 34.8 gm/dL; platelet count 2.56 Lakhs/cmm",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "hba1c mean blood glucose 352.2 mg/dl",
+          "draft_value": "HbA1c mean blood glucose 352.2 mg/dL",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "crp 00.23 mg/l within normal range for adults 5.0 mg/l",
+          "draft_value": "CRP 00.23 mg/L (within normal range for adults <5.0 mg/L)",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "serum creatinine result 1.07 mg/dl",
+          "draft_value": "Serum creatinine result: 1.07 mg/dL",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "serum creatinine result 1.04 mg/dl",
+          "draft_value": "Serum creatinine result: 1.04 mg/dL",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "diabetes monitoring blood sugar values recorded with insulin doses e.g. bs 264 b",
+          "draft_value": "Diabetes monitoring: blood sugar values recorded with insulin doses — e.g., BS 264 (BL), 230 (BD); insulin 160 (BL), 20U (BD); BS 265 (BBF), 198 (BL), 270 mg/dl (BD); insulin 22U H.R (BBF), 1220 (20) Lantus (BL), 1220 (BD); BS 219 (BBF), 164 g/dl (BL); insulin 18U (H.A) (BBF), 1220 (20U Lantus) (BL)",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "drug chart inj micromac dose 19m route iv freq 1-1-1 date 28/2/26",
+          "draft_value": "Drug chart: Inj MICROMAC (dose 19m, route IV, freq 1-1-1, date 28/2/26)",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "drug chart inj pan 40mg iv 1-0-0 from 28/2/26",
+          "draft_value": "Drug chart: Inj PAN 40mg IV 1-0-0 from 28/2/26",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "drug chart inj emeset 4mg iv 1-1-1 from 28/2/26",
+          "draft_value": "Drug chart: Inj EMESET 4mg IV 1-1-1 from 28/2/26",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "drug chart inj happyherve plus 1amp iv 0-1-0 from 28/2/26",
+          "draft_value": "Drug chart: Inj HAPPYHERVE PLUS 1amp IV 0-1-0 from 28/2/26",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "drug chart inj h.actrapid 10 unit s/c 1-1-1 from 8/2/26",
+          "draft_value": "Drug chart: Inj H.ACTRAPID 10 unit s/c 1-1-1 from 8/2/26",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "drug chart inj lantus 10u s/c od from 28/2/26",
+          "draft_value": "Drug chart: Inj LANTUS 10U s/c OD from 28/2/26",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "drug chart tab dolo speci 6.50mg po 1-1-1 from 28/2/26",
+          "draft_value": "Drug chart: Tab DOLO SPECI 6.50mg PO 1-1-1 from 28/2/26",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "iv fluid ns/rl 150ml/hr commenced at 2/6/26 9pm orally soft diet",
+          "draft_value": "IV fluid: NS/RL @ 150ml/hr commenced at 2/6/26 9pm; orally soft diet",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "consultation on 2/2/26 case reviewed care of afi dka uncontrolled t2dm b/c pyelo",
+          "draft_value": "Consultation on 2/2/26: case reviewed; care of AFI, DKA, uncontrolled T2DM, B/c pyelonephritis; febrile at 4pm 102.2°F; BP 134/80 mmHg; HR 135 bpm; SpO2 91% at RA; CBC, Sr. Creat ordered; CC remove stop; 8th hourly GRBS monitoring",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "consultation on 07/03/2026 care of afi dka uncontrolled t2dm b/l polynephritis b",
+          "draft_value": "Consultation on 07/03/2026: care of AFI, DKA, uncontrolled T2DM, B/L polynephritis; BP 170/80 mmHg; SpO2 97%; HR 110 bpm; ortho opinion advised; discharge on request (evening); diet counselling",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "orthopaedic consultation c/o pain r hip tenderness r range of movement painful a",
+          "draft_value": "Orthopaedic consultation: c/o pain (R) hip; tenderness (R); range of movement painful and stretched; H/o (R) tibia opened spu back; X-ray pelvis B/L hips AP view advised; diagnosis 9 synovitis; T. Ultracet 1-0-1 5/day; T. Etodolac 09/01-0",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "dietician consultation bed counselling done and diet chart issued start diet mod",
+          "draft_value": "Dietician consultation: bed counselling done and diet chart issued; start diet modification; allow low glycaemic load; include fibre rich foods",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient seen by dr and advised discharge on request ortho opinion also advised a",
+          "draft_value": "Patient seen by Dr and advised discharge on request; ortho opinion also advised at time of discharge",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient discharged",
+          "draft_value": "Patient discharged",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "patient presented with 3 days of loose stools vomiting fatigue and fever.",
+          "draft_value": null,
+          "reviewer_value": "Patient presented with 3 days of loose stools, vomiting, fatigue, and fever.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "initially treated at local clinic prior to admission.",
+          "draft_value": null,
+          "reviewer_value": "Initially treated at local clinic prior to admission.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "on arrival to emergency room bp 87/50 mmhg pulse 116 beats/min respiratory rate ",
+          "draft_value": null,
+          "reviewer_value": "On arrival to Emergency Room: BP 87/50 mmHg, Pulse 116 beats/min, Respiratory Rate 226 breaths/min, Temperature 98°F, Random Blood Sugar 443 mg/dL, GCS 15/15, SaO2 96%, Pain score 11/10.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "nursing assessment on admission temperature 99 f pulse 116 beats/min respiratory",
+          "draft_value": null,
+          "reviewer_value": "Nursing assessment on admission: Temperature 99°F, Pulse 116 beats/min, Respiratory Rate 22 breaths/min, BP 87/50 mmHg, SpO2 98%, Glucometer Random Blood Sugar 448 mg/dL.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "admitted to high dependency unit intravenous cannulation performed.",
+          "draft_value": null,
+          "reviewer_value": "Admitted to High Dependency Unit; intravenous cannulation performed.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "initial investigations cbc normal serum creatinine 1.65 mg/dl serum sodium 128.0",
+          "draft_value": null,
+          "reviewer_value": "Initial investigations: CBC normal, Serum creatinine 1.65 mg/dL, Serum sodium 128.00 mmol/L.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "treated with intravenous fluids intravenous antibiotics intravenous proton pump ",
+          "draft_value": null,
+          "reviewer_value": "Treated with intravenous fluids, intravenous antibiotics, intravenous proton pump inhibitors, intravenous antiemetics, and supportive measures.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "ultrasonography abdomen and pelvis grade-i fatty liver mildly edematous ascendin",
+          "draft_value": null,
+          "reviewer_value": "Ultrasonography abdomen and pelvis: Grade-I fatty liver, mildly edematous ascending colon (suggestive of colitis).",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tsh and free t4 normal.",
+          "draft_value": null,
+          "reviewer_value": "TSH and Free T4 normal.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "stool routine red blood cells 2-3/hpf pus cells plenty/hpf.",
+          "draft_value": null,
+          "reviewer_value": "Stool routine: red blood cells 2-3/hpf, pus cells plenty/hpf.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "at 10 00 pm on 27/2/26 chills tachycardia tachypnea injection paracetamol 500 mg",
+          "draft_value": null,
+          "reviewer_value": "At 10:00 PM on 27/2/26: chills, tachycardia, tachypnea; Injection Paracetamol 500 mg + 3 mg IV given.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "at 12 00 am on 2/2/26 fever spike 103 f injection paracetamol 1 g given.",
+          "draft_value": null,
+          "reviewer_value": "At 12:00 AM on 2/2/26: fever spike 103°F; Injection Paracetamol 1 g given.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "at 2 50 pm temperature 102 f injection paracetamol 1 g iv every 6 hours given.",
+          "draft_value": null,
+          "reviewer_value": "At 2:50 PM: temperature 102°F; Injection Paracetamol 1 g IV every 6 hours given.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "temperature 99.1 f at 6 15 pm sponge bath given.",
+          "draft_value": null,
+          "reviewer_value": "Temperature 99.1°F at 6:15 PM; sponge bath given.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "hypotension at 9 00 pm intravenous fluid normal saline 300 ml bolus given.",
+          "draft_value": null,
+          "reviewer_value": "Hypotension at 9:00 PM; intravenous fluid Normal Saline 300 mL bolus given.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "chills intravenous tramadol 2 ml + 3 ml normal saline given patient had sudden d",
+          "draft_value": null,
+          "reviewer_value": "Chills; intravenous Tramadol 2 mL + 3 mL Normal Saline given; patient had sudden desaturation and oxygen mask applied.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "foley s catheterization performed.",
+          "draft_value": null,
+          "reviewer_value": "Foley's catheterization performed.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "injection sodium bicarbonate 25 ml and normal saline 2 cycles given.",
+          "draft_value": null,
+          "reviewer_value": "Injection Sodium Bicarbonate 25 mL and Normal Saline 2 cycles given.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "intravenous fluid normal saline/ringer lactate at 150 ml/hr commenced.",
+          "draft_value": null,
+          "reviewer_value": "Intravenous fluid Normal Saline/Ringer Lactate at 150 mL/hr commenced.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "blood and urine cultures sent.",
+          "draft_value": null,
+          "reviewer_value": "Blood and urine cultures sent.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "ct kub ordered cancelled due to night shift and patient condition.",
+          "draft_value": null,
+          "reviewer_value": "CT KUB ordered; cancelled due to night shift and patient condition.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "on 28/2/26 morning bp 120/80 mmhg spo2 98% hr 65 beats/min respiratory rate 20 b",
+          "draft_value": null,
+          "reviewer_value": "On 28/2/26 morning: BP 120/80 mmHg, SpO2 98%, HR 65 beats/min, Respiratory Rate 20 breaths/min.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "injection meropenem 1 g iv given.",
+          "draft_value": null,
+          "reviewer_value": "Injection Meropenem 1 g IV given.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "bedside ultrasonography abdomen pelvis liver enlarged 17 cm with diffuse grade 1",
+          "draft_value": null,
+          "reviewer_value": "Bedside Ultrasonography Abdomen & Pelvis: Liver enlarged (17 cm) with diffuse grade 1 fatty infiltration; gallbladder with conglomerated calculus 13 mm; both kidneys mildly bulky; minimal ascites; minimal right pleural effusion with underlying subsegmental lung consolidation.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "ultrasonography impression mild hepatomegaly with grade 1 fatty infiltration cho",
+          "draft_value": null,
+          "reviewer_value": "Ultrasonography impression: Mild hepatomegaly with grade 1 fatty infiltration; Cholelithiasis without cholecystitis; Mildly bulky bilateral kidneys (suggested renal function test correlation towards pyelonephritis); Minimal ascites; Minimal right pleural effusion with underlying subsegmental lung consolidation.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "urine culture and sensitivity no significant bacteriuria colony count less than ",
+          "draft_value": null,
+          "reviewer_value": "Urine culture and sensitivity: No significant bacteriuria; colony count less than 10,000 CFU/mL.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "biochemistry serum creatinine 0.65 mg/dl random blood sugar 496.00 mg/dl serum s",
+          "draft_value": null,
+          "reviewer_value": "Biochemistry: Serum creatinine 0.65 mg/dL; Random Blood Sugar 496.00 mg/dL; Serum Sodium 127.00 mmol/L; Serum Potassium 3.64 mmol/L; Serum Chloride 84.90 mmol/L.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "cbc repeat hb 11.4 g/dl total wbc 7160 cells/cumm neutrophils 70% lymphocytes 17",
+          "draft_value": null,
+          "reviewer_value": "CBC (repeat): Hb 11.4 g/dL; total WBC 7160 cells/cumm; neutrophils 70%; lymphocytes 17%; eosinophils 1%; monocytes 4%; basophil 0%; PCV 32.8%; RBC 4.25 million/cumm; MCV 77.2 fL; MCH 26.8 pg; MCHC 34.8 g/dL; platelet count 2.56 Lakhs/cumm.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "hba1c mean blood glucose 352.2 mg/dl.",
+          "draft_value": null,
+          "reviewer_value": "HbA1c mean blood glucose 352.2 mg/dL.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "crp 00.23 mg/l.",
+          "draft_value": null,
+          "reviewer_value": "CRP 00.23 mg/L.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "serum creatinine 1.07 mg/dl 1.04 mg/dl.",
+          "draft_value": null,
+          "reviewer_value": "Serum creatinine: 1.07 mg/dL, 1.04 mg/dL.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "diabetes monitoring blood sugar values recorded with insulin doses.",
+          "draft_value": null,
+          "reviewer_value": "Diabetes monitoring: blood sugar values recorded with insulin doses.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "medication chart injection meropenem 1 g iv thrice daily injection pantoprazole ",
+          "draft_value": null,
+          "reviewer_value": "Medication chart: Injection Meropenem 1 g IV thrice daily; Injection Pantoprazole 40 mg IV once daily; Injection Emeset 4 mg IV thrice daily; Injection Heppy Nase Plus 1 ampoule IV twice daily; Injection Actrapid 10 units subcutaneous thrice daily; Injection Lantus 10 units subcutaneous once daily; Tablet Dolo 650 mg oral thrice daily.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "urology opinion sought.",
+          "draft_value": null,
+          "reviewer_value": "Urology opinion sought.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "orthopaedic consultation pain r hip tenderness r range of movement painful histo",
+          "draft_value": null,
+          "reviewer_value": "Orthopaedic consultation: pain (R) hip; tenderness (R); range of movement painful; history of (R) tibia open reduction internal fixation; X-ray pelvis bilateral hips AP view advised; diagnosis synovitis; Tablet Ultracet twice daily; Tablet Etodolac once daily.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "dietician consultation diet counselling provided low glycaemic load and fibre-ri",
+          "draft_value": null,
+          "reviewer_value": "Dietician consultation: diet counselling provided; low glycaemic load and fibre-rich foods advised.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "consultation on 2/2/26 reviewed for acute febrile illness diabetic ketoacidosis ",
+          "draft_value": null,
+          "reviewer_value": "Consultation on 2/2/26: reviewed for Acute Febrile Illness, Diabetic Ketoacidosis, uncontrolled Type 2 Diabetes Mellitus, bilateral pyelonephritis; 8th hourly Glucometer Random Blood Sugar monitoring.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "consultation on 07/03/2026 reviewed for acute febrile illness diabetic ketoacido",
+          "draft_value": null,
+          "reviewer_value": "Consultation on 07/03/2026: reviewed for Acute Febrile Illness, Diabetic Ketoacidosis, uncontrolled Type 2 Diabetes Mellitus, bilateral pyelonephritis; Orthopaedic opinion advised; discharge on request.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "patient advised to stay for further management but attenders not willing dischar",
+          "draft_value": null,
+          "reviewer_value": "Patient advised to stay for further management but attenders not willing; discharged at request.",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 0,
+      "n_modified": 13,
+      "n_inserted": 39,
+      "n_deleted": 63,
+      "n_distinct_deleted": 63,
+      "note": "reviewer deleted 63/76 (all distinct); 13 modified; reviewer added 39"
+    },
+    "procedures": {
+      "section": "procedures",
+      "kind": "list",
+      "items": [
+        {
+          "status": "kept",
+          "key": "urine culture and sensitivity sent",
+          "draft_value": "urine culture and sensitivity sent",
+          "reviewer_value": "Urine culture and sensitivity sent",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "iv canulization done in left hand 20g",
+          "draft_value": "IV Canulization done in left hand 20g",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "iv cannulation done on a 18 hand",
+          "draft_value": "IV cannulation done on a (18) hand",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "iv cannula present both hand cannula 20 g cannula left hand 18g cannula rt hand",
+          "draft_value": "IV cannula present both hand cannula 20 G cannula left hand 18G cannula RT hand",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "foley s catheter present",
+          "draft_value": "Foley's catheter present",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "foley s catheterisation",
+          "draft_value": "Foley's catheterisation",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "foley s bulb in situ usg report",
+          "draft_value": "Foley's bulb in situ (USG report)",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "foley s bulb noted in situ ct kub report",
+          "draft_value": "Foley's bulb noted in situ (CT KUB report)",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "poly s catheterization done",
+          "draft_value": "Poly's catheterization done",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient f/c present 16 number",
+          "draft_value": "patient F/C present 16 number",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "urine c./s.",
+          "draft_value": "Urine C./S.",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "blood c./s.",
+          "draft_value": "Blood C./S.",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "bld cls and urin cls send to lab",
+          "draft_value": "Bld Cls and Urin cls Send to lab",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "blood and urine culture sent due to fever spike",
+          "draft_value": "Blood and Urine Culture sent due to Fever Spike",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg abdomen and pelvis done",
+          "draft_value": "USG abdomen and pelvis done",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg abdomen pelvis bedside",
+          "draft_value": "USG Abdomen & Pelvis [BEDSIDE]",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg abdomen pelvis done by doctor",
+          "draft_value": "USG Abdomen & Pelvis done by doctor",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg/echo",
+          "draft_value": "USG/ECHO",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "adult trans-thoracic echo report",
+          "draft_value": "ADULT TRANS-THORACIC ECHO REPORT",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "c. t. kub plain",
+          "draft_value": "C. T. KUB (PLAIN)",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "ct kub planned/ordered",
+          "draft_value": "CT KUB planned/ordered",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "ct kub cancelled due to night shift / patient s condition",
+          "draft_value": "CT KUB cancelled due to night shift / patient's condition",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient ct kub plan foley s catheter clamped as per dr. advice",
+          "draft_value": "patient CT KUB plan, Foley's catheter clamped as per Dr. advice",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "ecg done",
+          "draft_value": "ECG done",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "ecg",
+          "draft_value": "ECG",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "abg arterial blood gas with lactate",
+          "draft_value": "ABG (Arterial Blood Gas) with Lactate",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "cbc sent to lab",
+          "draft_value": "CBC sent to lab",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "iv cannulation",
+          "draft_value": "IV Cannulation",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "pb sets vein o line",
+          "draft_value": "PB Sets & Vein O Line",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "oxygen",
+          "draft_value": "Oxygen",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient ct cvd ps done jelly is done",
+          "draft_value": "patient CT CVD Ps Done jelly is Done",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "urine for culture and sensitivity",
+          "draft_value": "URINE FOR CULTURE AND SENSITIVITY",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "2nd hourly grbs monitoring",
+          "draft_value": "2nd hourly GRBS monitoring",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "patient hourly grbs checked",
+          "draft_value": "patient hourly GRBS checked",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "intravenous cannulation performed 18g and 20g",
+          "draft_value": null,
+          "reviewer_value": "Intravenous cannulation performed (18G and 20G)",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "foley catheter 16 french in situ",
+          "draft_value": null,
+          "reviewer_value": "Foley catheter (16 French) in situ",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "blood culture and sensitivity sent",
+          "draft_value": null,
+          "reviewer_value": "Blood culture and sensitivity sent",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "ultrasonography of abdomen and pelvis performed",
+          "draft_value": null,
+          "reviewer_value": "Ultrasonography of abdomen and pelvis performed",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "transthoracic echocardiogram performed",
+          "draft_value": null,
+          "reviewer_value": "Transthoracic echocardiogram performed",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "computed tomography of kidneys ureters and bladder plain performed",
+          "draft_value": null,
+          "reviewer_value": "Computed tomography of kidneys, ureters, and bladder (plain) performed",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "electrocardiogram performed",
+          "draft_value": null,
+          "reviewer_value": "Electrocardiogram performed",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "arterial blood gas with lactate performed",
+          "draft_value": null,
+          "reviewer_value": "Arterial blood gas with lactate performed",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "complete blood count sent to laboratory",
+          "draft_value": null,
+          "reviewer_value": "Complete blood count sent to laboratory",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "oxygen therapy administered",
+          "draft_value": null,
+          "reviewer_value": "Oxygen therapy administered",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "glucometer random blood sugar monitoring performed hourly",
+          "draft_value": null,
+          "reviewer_value": "Glucometer random blood sugar monitoring performed hourly",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 1,
+      "n_modified": 0,
+      "n_inserted": 11,
+      "n_deleted": 33,
+      "n_distinct_deleted": 32,
+      "note": "reviewer deleted 33/34 (32 distinct, 1 dup); reviewer added 11"
+    },
+    "allergies": {
+      "section": "allergies",
+      "kind": "list",
+      "items": [
+        {
+          "status": "kept",
+          "key": "not brown",
+          "draft_value": "Not brown",
+          "reviewer_value": "Not brown",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "nalkbowy",
+          "draft_value": "NALKBOWY",
+          "reviewer_value": "NALKBOWY",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "ndt known",
+          "draft_value": "Ndt known",
+          "reviewer_value": "Ndt known",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "NOT known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "Not known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "not known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "nkda",
+          "draft_value": "NKDA",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "nkda",
+          "draft_value": "NKDA",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "no",
+          "draft_value": "No",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "nkda",
+          "draft_value": "NKDA",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "NOT known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "Not Known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "Not Known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "Not known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "Not known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "nkda",
+          "draft_value": "NKDA",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "not known",
+          "draft_value": "not known",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "no",
+          "draft_value": "NO",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "nkda",
+          "draft_value": "NKDA",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "nkda",
+          "draft_value": "NKDA",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": "duplicate"
+        },
+        {
+          "status": "deleted",
+          "key": "nka",
+          "draft_value": "NKA",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "no known allergies documented",
+          "draft_value": null,
+          "reviewer_value": "No known allergies documented",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 3,
+      "n_modified": 0,
+      "n_inserted": 1,
+      "n_deleted": 18,
+      "n_distinct_deleted": 4,
+      "note": "reviewer deleted 18/21 (4 distinct, 14 dup); reviewer added 1"
+    },
+    "follow_up": {
+      "section": "follow_up",
+      "kind": "list",
+      "items": [
+        {
+          "status": "deleted",
+          "key": "urine culture and sensitivity sent- report awaited.",
+          "draft_value": "Urine culture and sensitivity sent- report awaited.",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "review immediately in case of fever loose stools vomiting fatigue.",
+          "draft_value": "Review immediately in case of fever, loose stools, vomiting, fatigue.",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "review on 09.03.2026. cbc",
+          "draft_value": "Review on 09.03.2026. CBC",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tab. raciper 40mg 1-0-0 7 days before food",
+          "draft_value": "TAB. RACIPER 40MG 1-0-0 7 DAYS (BEFORE FOOD)",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tab. emeset 4mg 1-1-1 3 days",
+          "draft_value": "TAB. EMESET 4MG 1-1-1 3 DAYS",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tab. oflox tz 1-0-1 5 days",
+          "draft_value": "TAB. OFLOX TZ 1-0-1 5 DAYS",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tab m strong 1-0-0 15 days",
+          "draft_value": "TAB M STRONG 1-0-0 15 DAYS",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tab. zedott 1-1-1 3 days",
+          "draft_value": "TAB. ZEDOTT 1-1-1 3 DAYS",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tab. entro 1-0-1 3 days",
+          "draft_value": "TAB. ENTRO 1-0-1 3 DAYS",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tab. meftal spas 1 tab sos 4 tablets",
+          "draft_value": "TAB. MEFTAL SPAS 1 TAB SOS 4 TABLETS",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "tab. lopiramide 2mg 1-0-1 5 days",
+          "draft_value": "TAB. LOPIRAMIDE 2MG 1-0-1 5 DAYS",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tablet raciper 40 mg 1 tablet once daily before food for 7 days",
+          "draft_value": null,
+          "reviewer_value": "Tablet Raciper 40 mg: 1 tablet once daily before food for 7 days",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tablet emeset 4 mg 1 tablet three times daily for 3 days",
+          "draft_value": null,
+          "reviewer_value": "Tablet Emeset 4 mg: 1 tablet three times daily for 3 days",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tablet oflox tz 1 tablet twice daily for 5 days",
+          "draft_value": null,
+          "reviewer_value": "Tablet Oflox TZ: 1 tablet twice daily for 5 days",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tablet m strong 1 tablet once daily for 15 days",
+          "draft_value": null,
+          "reviewer_value": "Tablet M Strong: 1 tablet once daily for 15 days",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tablet zedott 1 tablet three times daily for 3 days",
+          "draft_value": null,
+          "reviewer_value": "Tablet Zedott: 1 tablet three times daily for 3 days",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tablet entro 1 tablet twice daily for 3 days",
+          "draft_value": null,
+          "reviewer_value": "Tablet Entro: 1 tablet twice daily for 3 days",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tablet loperamide 2 mg 1 tablet twice daily for 5 days",
+          "draft_value": null,
+          "reviewer_value": "Tablet Loperamide 2 mg: 1 tablet twice daily for 5 days",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "tablet meftal spas 1 tablet as needed maximum 4 tablets",
+          "draft_value": null,
+          "reviewer_value": "Tablet Meftal Spas: 1 tablet as needed (maximum 4 tablets)",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "review on 09.03.2026 for complete blood count",
+          "draft_value": null,
+          "reviewer_value": "Review on 09.03.2026 for Complete Blood Count",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "urine culture and sensitivity report pending",
+          "draft_value": null,
+          "reviewer_value": "Urine culture and sensitivity report pending",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "seek immediate medical review if fever loose stools vomiting or fatigue occur",
+          "draft_value": null,
+          "reviewer_value": "Seek immediate medical review if fever, loose stools, vomiting, or fatigue occur",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 0,
+      "n_modified": 0,
+      "n_inserted": 11,
+      "n_deleted": 11,
+      "n_distinct_deleted": 11,
+      "note": "reviewer deleted 11/11 (all distinct); reviewer added 11"
+    },
+    "pending_results": {
+      "section": "pending_results",
+      "kind": "list",
+      "items": [
+        {
+          "status": "deleted",
+          "key": "urine culture and sensitivity sent- report awaited",
+          "draft_value": "Urine culture and sensitivity sent- report awaited",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "review on 09.03.2026. cbc",
+          "draft_value": "Review on 09.03.2026. CBC",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "usg abdomen pelvis done - report awaited",
+          "draft_value": "USG Abdomen & Pelvis done - Report Awaited",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "urine routine cbc sr.criyahu and sr. sodium send to lab report awaited",
+          "draft_value": "Urine Routine & CBC Sr.Criyahu and Sr. Sodium Send to Lab Report Awaited",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "blood culture and urine culture sent to lab - report due",
+          "draft_value": "Blood culture and Urine culture sent to lab - Report due",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "deleted",
+          "key": "ct kub - ct scan due",
+          "draft_value": "CT KUB - CT scan due",
+          "reviewer_value": null,
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": true,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "complete blood count serum creatinine and serum sodium report awaited",
+          "draft_value": null,
+          "reviewer_value": "Complete blood count, serum creatinine, and serum sodium: report awaited",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "urine routine urine culture and sensitivity and blood culture report awaited",
+          "draft_value": null,
+          "reviewer_value": "Urine routine, urine culture and sensitivity, and blood culture: report awaited",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "ultrasonography abdomen and pelvis report awaited",
+          "draft_value": null,
+          "reviewer_value": "Ultrasonography abdomen and pelvis: report awaited",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "computed tomography kidney ureter and bladder report awaited",
+          "draft_value": null,
+          "reviewer_value": "Computed tomography kidney, ureter, and bladder: report awaited",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "inserted",
+          "key": "follow-up review on 09.03.2026",
+          "draft_value": null,
+          "reviewer_value": "Follow-up review on 09.03.2026",
+          "similarity": 0.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 0,
+      "n_modified": 0,
+      "n_inserted": 5,
+      "n_deleted": 6,
+      "n_distinct_deleted": 6,
+      "note": "reviewer deleted 6/6 (all distinct); reviewer added 5"
+    },
+    "discharge_medications": {
+      "section": "discharge_medications",
+      "kind": "meds",
+      "items": [
+        {
+          "status": "kept",
+          "key": "ing::esomeprazole",
+          "draft_value": "TAB. RACIPER | 40MG |  | 1-0-0",
+          "reviewer_value": "TAB. RACIPER | 40MG |  | 1-0-0",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "ing::ondansetron",
+          "draft_value": "TAB. EMESET | 4MG |  | 1-1-1",
+          "reviewer_value": "TAB. EMESET | 4MG |  | 1-1-1",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "ing::ofloxacin+tinidazole",
+          "draft_value": "TAB. OFLOX TZ |  |  | 1-0-1",
+          "reviewer_value": "TAB. OFLOX TZ |  |  | 1-0-1",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "name::tab m strong",
+          "draft_value": "TAB M STRONG |  |  | 1-0-0",
+          "reviewer_value": "TAB M STRONG |  |  | 1-0-0",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "name::tab. zedott",
+          "draft_value": "TAB. ZEDOTT |  |  | 1-1-1",
+          "reviewer_value": "TAB. ZEDOTT |  |  | 1-1-1",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "name::tab. entro",
+          "draft_value": "TAB. ENTRO |  |  | 1-0-1",
+          "reviewer_value": "TAB. ENTRO |  |  | 1-0-1",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "ing::mefenamic acid+dicyclomine",
+          "draft_value": "TAB. MEFTAL SPAS |  |  | 1 TAB SOS",
+          "reviewer_value": "TAB. MEFTAL SPAS |  |  | 1 TAB SOS",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "ing::loperamide",
+          "draft_value": "TAB. LOPIRAMIDE | 2MG |  | 1-0-1",
+          "reviewer_value": "TAB. LOPIRAMIDE | 2MG |  | 1-0-1",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 8,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged (8 kept)"
+    },
+    "medication_changes": {
+      "section": "medication_changes",
+      "kind": "list",
+      "items": [
+        {
+          "status": "kept",
+          "key": "tab. emeset",
+          "draft_value": "TAB. EMESET | changed | dose mg -> 4MG",
+          "reviewer_value": "TAB. EMESET | changed | dose mg -> 4MG",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "paracetol",
+          "draft_value": "Paracetol | stopped |",
+          "reviewer_value": "Paracetol | stopped |",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "inj-pan",
+          "draft_value": "Inj-PAN | stopped |",
+          "reviewer_value": "Inj-PAN | stopped |",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "inj- meropenem",
+          "draft_value": "Inj- Meropenem | stopped | high-risk drug stopped",
+          "reviewer_value": "Inj- Meropenem | stopped | high-risk drug stopped",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "tramadol",
+          "draft_value": "tramadol | stopped |",
+          "reviewer_value": "tramadol | stopped |",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "h.actrapid",
+          "draft_value": "H.ACTRAPID | stopped | high-risk drug stopped",
+          "reviewer_value": "H.ACTRAPID | stopped | high-risk drug stopped",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "lantus",
+          "draft_value": "LANTUS | stopped | high-risk drug stopped",
+          "reviewer_value": "LANTUS | stopped | high-risk drug stopped",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "insulin h.r",
+          "draft_value": "Insulin (H.R) | stopped | high-risk drug stopped",
+          "reviewer_value": "Insulin (H.R) | stopped | high-risk drug stopped",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "tab. raciper",
+          "draft_value": "TAB. RACIPER | added |",
+          "reviewer_value": "TAB. RACIPER | added |",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "tab. oflox tz",
+          "draft_value": "TAB. OFLOX TZ | added |",
+          "reviewer_value": "TAB. OFLOX TZ | added |",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "tab. meftal spas",
+          "draft_value": "TAB. MEFTAL SPAS | added |",
+          "reviewer_value": "TAB. MEFTAL SPAS | added |",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        },
+        {
+          "status": "kept",
+          "key": "tab. lopiramide",
+          "draft_value": "TAB. LOPIRAMIDE | added |",
+          "reviewer_value": "TAB. LOPIRAMIDE | added |",
+          "similarity": 1.0,
+          "value_edit_distance": 0,
+          "is_distinct_fact": false,
+          "detail": ""
+        }
+      ],
+      "n_kept": 12,
+      "n_modified": 0,
+      "n_inserted": 0,
+      "n_deleted": 0,
+      "n_distinct_deleted": 0,
+      "note": "unchanged (12 kept)"
+    }
+  },
+  "flags": {
+    "kept": [
+      "ambiguous_date::admission_date",
+      "conflict::",
+      "conflict::diagnoses",
+      "interaction::discharge_medications",
+      "medication::inj-pan",
+      "medication::tab. emeset",
+      "medication::tab. lopiramide",
+      "medication::tab. meftal spas",
+      "medication::tab. oflox tz",
+      "medication::tab. raciper",
+      "missing::discharge_date",
+      "omission::abnormal_lab",
+      "omission::clinical_event",
+      "omission::diagnoses",
+      "omission::diagnosis",
+      "pending::pending_results",
+      "safety::glucose",
+      "safety::h.actrapid",
+      "safety::inj- meropenem",
+      "safety::insulin (h.r)",
+      "safety::lantus",
+      "safety::medication_changes",
+      "safety::potassium",
+      "safety::sodium",
+      "safety::systolic_bp",
+      "unverified::hospital_course"
+    ],
+    "removed_by_reviewer": [],
+    "missed_by_agent": [],
+    "missed_critical_high": []
+  }
+}

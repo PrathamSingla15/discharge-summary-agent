@@ -1,0 +1,2987 @@
+{
+  "patient_id": "patient-2",
+  "demographics": {
+    "name": {
+      "field": "name",
+      "value": null,
+      "status": "missing",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "missing"
+    },
+    "age": {
+      "field": "age",
+      "value": null,
+      "status": "missing",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "missing"
+    },
+    "sex": {
+      "field": "sex",
+      "value": "she",
+      "status": "sourced",
+      "evidence": [
+        {
+          "doc_id": "p1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Initially she was treated at local clinic."
+        }
+      ],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": null
+    },
+    "mrn": {
+      "field": "mrn",
+      "value": null,
+      "status": "missing",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "missing"
+    },
+    "weight": {
+      "field": "weight",
+      "value": "71kg",
+      "status": "sourced",
+      "evidence": [
+        {
+          "doc_id": "p16",
+          "page": 16,
+          "line_start": 5,
+          "line_end": 6,
+          "quote": "Weight          Blood Group          SPO2 (if required)          GRBS (if required)\n                     71kg"
+        }
+      ],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": null
+    }
+  },
+  "admission_date": {
+    "field": "admission_date",
+    "value": "06-2-26",
+    "status": "pending",
+    "evidence": [
+      {
+        "doc_id": "p16",
+        "page": 16,
+        "line_start": 3,
+        "line_end": 3,
+        "quote": "Date & Time of Nursing Initial Assessment: 06-2-26  0141 General Consent Signed: Yes / No"
+      }
+    ],
+    "confidence": null,
+    "conflict": null,
+    "review_flag": "ambiguous_date"
+  },
+  "discharge_date": {
+    "field": "discharge_date",
+    "value": null,
+    "status": "missing",
+    "evidence": [],
+    "confidence": null,
+    "conflict": null,
+    "review_flag": "missing"
+  },
+  "principal_diagnoses": [
+    {
+      "field": "principal_diagnoses",
+      "value": "Acute gastroenteritis with dehydration",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    }
+  ],
+  "secondary_diagnoses": [
+    {
+      "field": "secondary_diagnoses",
+      "value": "Urinary tract infection",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    }
+  ],
+  "hospital_course": [
+    {
+      "field": "hospital_course",
+      "value": "Patient presented to the Emergency Room with fever and general weakness; intravenous cannulation performed.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Initial investigations showed normal complete blood count.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Serum creatinine was elevated at 1.65 mg/dL; repeat serum creatinine was normal at 1.17 mg/dL.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Serum electrolytes showed low serum sodium (128.00 mmol/L).",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Urine routine showed ketone bodies (+), 10-12/hpf pus cells, 15-20/hpf epithelial cells, and bacteria; urine culture and sensitivity showed no significant bacteriuria.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Stool routine showed 2-3/hpf red blood cells and plenty of pus cells.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Widal test: Salmonella typhi O positive 1:160, Salmonella typhi H positive 1:80.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Arterial blood gas: pH 7.38, pCO2 32, pO2 72, sodium 114 mmol/L, potassium 2.65 mmol/L, HCO3 19.20, BE -5.80, lactate 0.80.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Thyroid stimulating hormone and free T4 were normal.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Electrocardiogram performed in Emergency Room.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Echocardiogram: normal left ventricular systolic function, LVEF 60%, trivial aortic/mitral regurgitation, mild tricuspid regurgitation, no clot/vegetation, sinus tachycardia (HR 149 bpm).",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Ultrasonography abdomen and pelvis: mild hepatomegaly with grade 1 fatty infiltration, cholelithiasis without cholecystitis, mildly bulky bilateral kidneys, minimal ascites, minimal right pleural effusion with underlying subsegmental lung consolidation.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Computed tomography KUB: bilateral perinephric fat plane stranding, mildly bulky kidneys, features suggestive of acute pyelonephritis, tiny left renal calyceal calculus, hepatomegaly, cholelithiasis, minimal ascites, bilateral mild pleural effusion with subsegmental lung consolidation.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Patient admitted to High Dependency Unit.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Treated with intravenous fluids, intravenous antibiotics, intravenous proton pump inhibitors, intravenous antiemetics, and supportive measures.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Intravenous medications administered: Injection Emeset 4 mg, Injection Pantoprazole 40 mg, Injection Meropenem 1 g, Injection Heppy Nase plus.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Intravenous sodium bicarbonate 25 mL and normal saline cycles administered.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Intravenous tramadol 2 mL with 3 mL normal saline administered for chills.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Intravenous paracetamol 1 g administered for fever spikes.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Intravenous insulin Actrapid 1-1-1 administered subcutaneously; Insulin Lantus 10 units once daily administered subcutaneously.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Glucometer random blood sugar on admission was 443 mg/dL; subsequent readings documented on diabetes monitoring chart.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Foley's catheterization performed.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Oxygen mask applied for sudden desaturation.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Intravenous normal saline boluses administered for hypotension.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Patient monitored for fever spikes and SpO2; sponge bath provided as needed.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Urology consultation obtained.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Orthopedic consultation: right hip pain; X-ray pelvis AP view advised; diagnosis of right synovitis; Tablet Ultracet twice daily and Tablet Etodolac prescribed.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Dietician consultation: diet chart issued with low glycemic load and fiber-rich foods.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "No bed sores noted during hospital stay.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "hospital_course",
+      "value": "Patient discharged at request against medical advice.",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    }
+  ],
+  "procedures": [
+    {
+      "field": "procedures",
+      "value": "Intravenous cannulation performed (18G and 20G)",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Foley catheter (16 French) in situ",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Blood culture and sensitivity sent",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Urine culture and sensitivity sent",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Ultrasonography of abdomen and pelvis performed",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Transthoracic echocardiogram performed",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Computed tomography of kidneys, ureters, and bladder (plain) performed",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Electrocardiogram performed",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Arterial blood gas with lactate performed",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Complete blood count sent to laboratory",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Oxygen therapy administered",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "procedures",
+      "value": "Glucometer random blood sugar monitoring performed hourly",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    }
+  ],
+  "discharge_medications": [
+    {
+      "name": {
+        "field": "name",
+        "value": "TAB. RACIPER",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 17,
+            "line_end": 17,
+            "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "rxnorm_ingredient": "esomeprazole",
+      "dose": {
+        "field": "dose",
+        "value": "40MG",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 17,
+            "line_end": 17,
+            "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "route": {
+        "field": "route",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "frequency": {
+        "field": "frequency",
+        "value": "1-0-0",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 17,
+            "line_end": 17,
+            "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "duration": {
+        "field": "duration",
+        "value": "7 DAYS (BEFORE FOOD)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 17,
+            "line_end": 17,
+            "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "change_type": "unknown",
+      "reason_documented": false,
+      "source_phase": "discharge",
+      "notes": ""
+    },
+    {
+      "name": {
+        "field": "name",
+        "value": "TAB. EMESET",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 18,
+            "line_end": 18,
+            "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "rxnorm_ingredient": "ondansetron",
+      "dose": {
+        "field": "dose",
+        "value": "4MG",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 18,
+            "line_end": 18,
+            "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "route": {
+        "field": "route",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "frequency": {
+        "field": "frequency",
+        "value": "1-1-1",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 18,
+            "line_end": 18,
+            "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "duration": {
+        "field": "duration",
+        "value": "3 DAYS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 18,
+            "line_end": 18,
+            "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "change_type": "unknown",
+      "reason_documented": false,
+      "source_phase": "discharge",
+      "notes": ""
+    },
+    {
+      "name": {
+        "field": "name",
+        "value": "TAB. OFLOX TZ",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 19,
+            "line_end": 19,
+            "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "rxnorm_ingredient": "ofloxacin+tinidazole",
+      "dose": {
+        "field": "dose",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "route": {
+        "field": "route",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "frequency": {
+        "field": "frequency",
+        "value": "1-0-1",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 19,
+            "line_end": 19,
+            "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "duration": {
+        "field": "duration",
+        "value": "5 DAYS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 19,
+            "line_end": 19,
+            "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "change_type": "unknown",
+      "reason_documented": false,
+      "source_phase": "discharge",
+      "notes": ""
+    },
+    {
+      "name": {
+        "field": "name",
+        "value": "TAB M STRONG",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 20,
+            "line_end": 20,
+            "quote": "4 | TAB M STRONG | | 1-0-0 | 15 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "rxnorm_ingredient": null,
+      "dose": {
+        "field": "dose",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "route": {
+        "field": "route",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "frequency": {
+        "field": "frequency",
+        "value": "1-0-0",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 20,
+            "line_end": 20,
+            "quote": "4 | TAB M STRONG | | 1-0-0 | 15 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "duration": {
+        "field": "duration",
+        "value": "15 DAYS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 20,
+            "line_end": 20,
+            "quote": "4 | TAB M STRONG | | 1-0-0 | 15 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "change_type": "unknown",
+      "reason_documented": false,
+      "source_phase": "discharge",
+      "notes": ""
+    },
+    {
+      "name": {
+        "field": "name",
+        "value": "TAB. ZEDOTT",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 21,
+            "line_end": 21,
+            "quote": "5 | TAB. ZEDOTT | | 1-1-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "rxnorm_ingredient": null,
+      "dose": {
+        "field": "dose",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "route": {
+        "field": "route",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "frequency": {
+        "field": "frequency",
+        "value": "1-1-1",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 21,
+            "line_end": 21,
+            "quote": "5 | TAB. ZEDOTT | | 1-1-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "duration": {
+        "field": "duration",
+        "value": "3 DAYS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 21,
+            "line_end": 21,
+            "quote": "5 | TAB. ZEDOTT | | 1-1-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "change_type": "unknown",
+      "reason_documented": false,
+      "source_phase": "discharge",
+      "notes": ""
+    },
+    {
+      "name": {
+        "field": "name",
+        "value": "TAB. ENTRO",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 22,
+            "line_end": 22,
+            "quote": "6 | TAB. ENTRO | | 1-0-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "rxnorm_ingredient": null,
+      "dose": {
+        "field": "dose",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "route": {
+        "field": "route",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "frequency": {
+        "field": "frequency",
+        "value": "1-0-1",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 22,
+            "line_end": 22,
+            "quote": "6 | TAB. ENTRO | | 1-0-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "duration": {
+        "field": "duration",
+        "value": "3 DAYS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 22,
+            "line_end": 22,
+            "quote": "6 | TAB. ENTRO | | 1-0-1 | 3 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "change_type": "unknown",
+      "reason_documented": false,
+      "source_phase": "discharge",
+      "notes": ""
+    },
+    {
+      "name": {
+        "field": "name",
+        "value": "TAB. MEFTAL SPAS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 23,
+            "line_end": 23,
+            "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "rxnorm_ingredient": "mefenamic acid+dicyclomine",
+      "dose": {
+        "field": "dose",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "route": {
+        "field": "route",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "frequency": {
+        "field": "frequency",
+        "value": "1 TAB SOS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 23,
+            "line_end": 23,
+            "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "duration": {
+        "field": "duration",
+        "value": "4 TABLETS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 23,
+            "line_end": 23,
+            "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "change_type": "unknown",
+      "reason_documented": false,
+      "source_phase": "discharge",
+      "notes": ""
+    },
+    {
+      "name": {
+        "field": "name",
+        "value": "TAB. LOPIRAMIDE",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 24,
+            "line_end": 24,
+            "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "rxnorm_ingredient": "loperamide",
+      "dose": {
+        "field": "dose",
+        "value": "2MG",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 24,
+            "line_end": 24,
+            "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "route": {
+        "field": "route",
+        "value": null,
+        "status": "missing",
+        "evidence": [],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": "missing"
+      },
+      "frequency": {
+        "field": "frequency",
+        "value": "1-0-1",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 24,
+            "line_end": 24,
+            "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "duration": {
+        "field": "duration",
+        "value": "5 DAYS",
+        "status": "sourced",
+        "evidence": [
+          {
+            "doc_id": "p2",
+            "page": 2,
+            "line_start": 24,
+            "line_end": 24,
+            "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+          }
+        ],
+        "confidence": null,
+        "conflict": null,
+        "review_flag": null
+      },
+      "change_type": "unknown",
+      "reason_documented": false,
+      "source_phase": "discharge",
+      "notes": ""
+    }
+  ],
+  "medication_changes": [
+    {
+      "drug": "TAB. EMESET",
+      "change_type": "changed",
+      "detail": "dose mg -> 4MG",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p4",
+          "page": 4,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "[ILLEGIBLE] EMESET | mg/IV"
+        },
+        {
+          "doc_id": "p4",
+          "page": 4,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "[ILLEGIBLE] EMESET | mg/IV"
+        },
+        {
+          "doc_id": "p4",
+          "page": 4,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "[ILLEGIBLE] EMESET | mg/IV"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+        }
+      ]
+    },
+    {
+      "drug": "Paracetol",
+      "change_type": "stopped",
+      "detail": "",
+      "reason_documented": true,
+      "flagged": false,
+      "evidence": [
+        {
+          "doc_id": "p7",
+          "page": 7,
+          "line_start": 20,
+          "line_end": 20,
+          "quote": "Inj:- Paracetol 500+3mg NAS =5ml"
+        },
+        {
+          "doc_id": "p7",
+          "page": 7,
+          "line_start": 20,
+          "line_end": 21,
+          "quote": "Inj:- Paracetol 500+3mg NAS =5ml\n=5ml IV as per advice given"
+        },
+        {
+          "doc_id": "p7",
+          "page": 7,
+          "line_start": 21,
+          "line_end": 21,
+          "quote": "=5ml IV as per advice given"
+        }
+      ]
+    },
+    {
+      "drug": "Inj-PAN",
+      "change_type": "stopped",
+      "detail": "",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 15,
+          "line_end": 15,
+          "quote": "Inj-Emeset 4mg, Inj-PAN 40mg,"
+        },
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 15,
+          "line_end": 15,
+          "quote": "Inj-Emeset 4mg, Inj-PAN 40mg,"
+        }
+      ]
+    },
+    {
+      "drug": "Inj- Meropenem",
+      "change_type": "stopped",
+      "detail": "high-risk drug stopped",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "Inj- Meropenem 1gm, Inj-Heppy Nase"
+        },
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "Inj- Meropenem 1gm, Inj-Heppy Nase"
+        }
+      ]
+    },
+    {
+      "drug": "tramadol",
+      "change_type": "stopped",
+      "detail": "",
+      "reason_documented": true,
+      "flagged": false,
+      "evidence": [
+        {
+          "doc_id": "p65",
+          "page": 65,
+          "line_start": 6,
+          "line_end": 7,
+          "quote": "advice IVF- tramadol 2ml + 3ml NS\n= 5ml . 3ml IV & 2ml 2a 500ml"
+        },
+        {
+          "doc_id": "p65",
+          "page": 65,
+          "line_start": 6,
+          "line_end": 7,
+          "quote": "advice IVF- tramadol 2ml + 3ml NS\n= 5ml . 3ml IV & 2ml 2a 500ml"
+        },
+        {
+          "doc_id": "p65",
+          "page": 65,
+          "line_start": 7,
+          "line_end": 7,
+          "quote": "= 5ml . 3ml IV & 2ml 2a 500ml"
+        }
+      ]
+    },
+    {
+      "drug": "H.ACTRAPID",
+      "change_type": "stopped",
+      "detail": "high-risk drug stopped",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 27,
+          "line_end": 27,
+          "quote": "H.ACTRAPID."
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 29,
+          "line_end": 29,
+          "quote": "10 unit"
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 31,
+          "line_end": 31,
+          "quote": "Route                            s|c"
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 32,
+          "line_end": 32,
+          "quote": "Freq                             1-1-1"
+        }
+      ]
+    },
+    {
+      "drug": "LANTUS",
+      "change_type": "stopped",
+      "detail": "high-risk drug stopped",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 9,
+          "line_end": 9,
+          "quote": "LANTUS"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 10,
+          "line_end": 10,
+          "quote": "Dose                                 10 U"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 11,
+          "line_end": 11,
+          "quote": "Route                                SLC"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 12,
+          "line_end": 12,
+          "quote": "Freq                                 OD."
+        }
+      ]
+    },
+    {
+      "drug": "Insulin (H.R)",
+      "change_type": "stopped",
+      "detail": "high-risk drug stopped",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p25",
+          "page": 25,
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Insulin dose | 22U H.R"
+        },
+        {
+          "doc_id": "p25",
+          "page": 25,
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Insulin dose | 22U H.R"
+        }
+      ]
+    },
+    {
+      "drug": "TAB. RACIPER",
+      "change_type": "added",
+      "detail": "",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+        }
+      ]
+    },
+    {
+      "drug": "TAB. OFLOX TZ",
+      "change_type": "added",
+      "detail": "",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 19,
+          "line_end": 19,
+          "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 19,
+          "line_end": 19,
+          "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 19,
+          "line_end": 19,
+          "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+        }
+      ]
+    },
+    {
+      "drug": "TAB. MEFTAL SPAS",
+      "change_type": "added",
+      "detail": "",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 23,
+          "line_end": 23,
+          "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 23,
+          "line_end": 23,
+          "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 23,
+          "line_end": 23,
+          "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+        }
+      ]
+    },
+    {
+      "drug": "TAB. LOPIRAMIDE",
+      "change_type": "added",
+      "detail": "",
+      "reason_documented": false,
+      "flagged": true,
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+        }
+      ]
+    }
+  ],
+  "allergies": [
+    {
+      "field": "allergies",
+      "value": "No known allergies documented",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "allergies",
+      "value": "Not brown",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "allergies",
+      "value": "NALKBOWY",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "allergies",
+      "value": "Ndt known",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    }
+  ],
+  "follow_up": [
+    {
+      "field": "follow_up",
+      "value": "Tablet Raciper 40 mg: 1 tablet once daily before food for 7 days",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Tablet Emeset 4 mg: 1 tablet three times daily for 3 days",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Tablet Oflox TZ: 1 tablet twice daily for 5 days",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Tablet M Strong: 1 tablet once daily for 15 days",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Tablet Zedott: 1 tablet three times daily for 3 days",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Tablet Entro: 1 tablet twice daily for 3 days",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Tablet Loperamide 2 mg: 1 tablet twice daily for 5 days",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Tablet Meftal Spas: 1 tablet as needed (maximum 4 tablets)",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Review on 09.03.2026 for Complete Blood Count",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Urine culture and sensitivity report pending",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "follow_up",
+      "value": "Seek immediate medical review if fever, loose stools, vomiting, or fatigue occur",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    }
+  ],
+  "pending_results": [
+    {
+      "field": "pending_results",
+      "value": "Complete blood count, serum creatinine, and serum sodium: report awaited",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "pending_results",
+      "value": "Urine routine, urine culture and sensitivity, and blood culture: report awaited",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "pending_results",
+      "value": "Ultrasonography abdomen and pelvis: report awaited",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "pending_results",
+      "value": "Computed tomography kidney, ureter, and bladder: report awaited",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    },
+    {
+      "field": "pending_results",
+      "value": "Follow-up review on 09.03.2026",
+      "status": "pending",
+      "evidence": [],
+      "confidence": null,
+      "conflict": null,
+      "review_flag": "unverified"
+    }
+  ],
+  "discharge_condition": {
+    "field": "discharge_condition",
+    "value": "Hemodynamically stable",
+    "status": "sourced",
+    "evidence": [
+      {
+        "doc_id": "p2",
+        "page": 2,
+        "line_start": 10,
+        "line_end": 12,
+        "quote": "CONDITION AT DISCHARGE:\n\nHemodynamically stable"
+      }
+    ],
+    "confidence": null,
+    "conflict": null,
+    "review_flag": null
+  },
+  "conflicts": [
+    {
+      "field": "diagnoses",
+      "kind": "diagnosis_severity",
+      "values": [
+        {
+          "field": "diagnosis",
+          "value": "Cholelithiasis without cholecystitis",
+          "status": "sourced",
+          "evidence": [
+            {
+              "doc_id": "p30",
+              "page": 30,
+              "line_start": 15,
+              "line_end": 15,
+              "quote": "Cholelithiasis without cholecystitis."
+            }
+          ],
+          "confidence": null,
+          "conflict": null,
+          "review_flag": null
+        },
+        {
+          "field": "secondary_diagnosis",
+          "value": "URINARY TRACT INFECTION",
+          "status": "sourced",
+          "evidence": [
+            {
+              "doc_id": "p1",
+              "page": 1,
+              "line_start": 3,
+              "line_end": 3,
+              "quote": "2) URINARY TRACT INFECTION"
+            }
+          ],
+          "confidence": null,
+          "conflict": null,
+          "review_flag": null
+        }
+      ],
+      "note": "Source asserts 'Cholelithiasis without cholecystitis' but draft lists 'URINARY TRACT INFECTION' — verify kind/severity."
+    }
+  ],
+  "flags": [
+    {
+      "severity": "low",
+      "category": "missing",
+      "message": "'discharge_date' not found in source documents: nothing extractable for 'discharge_date'",
+      "field": "discharge_date",
+      "evidence": []
+    },
+    {
+      "severity": "moderate",
+      "category": "medication",
+      "message": "Medication changed without documented reason: TAB. EMESET (dose mg -> 4MG)",
+      "field": "TAB. EMESET",
+      "evidence": [
+        {
+          "doc_id": "p4",
+          "page": 4,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "[ILLEGIBLE] EMESET | mg/IV"
+        },
+        {
+          "doc_id": "p4",
+          "page": 4,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "[ILLEGIBLE] EMESET | mg/IV"
+        },
+        {
+          "doc_id": "p4",
+          "page": 4,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "[ILLEGIBLE] EMESET | mg/IV"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "medication",
+      "message": "Medication stopped without documented reason: Inj-PAN",
+      "field": "Inj-PAN",
+      "evidence": [
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 15,
+          "line_end": 15,
+          "quote": "Inj-Emeset 4mg, Inj-PAN 40mg,"
+        },
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 15,
+          "line_end": 15,
+          "quote": "Inj-Emeset 4mg, Inj-PAN 40mg,"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "HIGH-RISK medication stopped without documented reason: Inj- Meropenem (antibiotic (carbapenem))",
+      "field": "Inj- Meropenem",
+      "evidence": [
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "Inj- Meropenem 1gm, Inj-Heppy Nase"
+        },
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "Inj- Meropenem 1gm, Inj-Heppy Nase"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "HIGH-RISK medication stopped without documented reason: H.ACTRAPID (insulin (short-acting))",
+      "field": "H.ACTRAPID",
+      "evidence": [
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 27,
+          "line_end": 27,
+          "quote": "H.ACTRAPID."
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 29,
+          "line_end": 29,
+          "quote": "10 unit"
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 31,
+          "line_end": 31,
+          "quote": "Route                            s|c"
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 32,
+          "line_end": 32,
+          "quote": "Freq                             1-1-1"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "HIGH-RISK medication stopped without documented reason: LANTUS (insulin (long-acting))",
+      "field": "LANTUS",
+      "evidence": [
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 9,
+          "line_end": 9,
+          "quote": "LANTUS"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 10,
+          "line_end": 10,
+          "quote": "Dose                                 10 U"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 11,
+          "line_end": 11,
+          "quote": "Route                                SLC"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 12,
+          "line_end": 12,
+          "quote": "Freq                                 OD."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "HIGH-RISK medication stopped without documented reason: Insulin (H.R) (insulin)",
+      "field": "Insulin (H.R)",
+      "evidence": [
+        {
+          "doc_id": "p25",
+          "page": 25,
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Insulin dose | 22U H.R"
+        },
+        {
+          "doc_id": "p25",
+          "page": 25,
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Insulin dose | 22U H.R"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "medication",
+      "message": "Medication added without documented reason: TAB. RACIPER",
+      "field": "TAB. RACIPER",
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD)"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "medication",
+      "message": "Medication added without documented reason: TAB. OFLOX TZ",
+      "field": "TAB. OFLOX TZ",
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 19,
+          "line_end": 19,
+          "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 19,
+          "line_end": 19,
+          "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 19,
+          "line_end": 19,
+          "quote": "3 | TAB. OFLOX TZ | | 1-0-1 | 5 DAYS"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "medication",
+      "message": "Medication added without documented reason: TAB. MEFTAL SPAS",
+      "field": "TAB. MEFTAL SPAS",
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 23,
+          "line_end": 23,
+          "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 23,
+          "line_end": 23,
+          "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 23,
+          "line_end": 23,
+          "quote": "7 | TAB. MEFTAL SPAS | | 1 TAB SOS | 4 TABLETS"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "medication",
+      "message": "Medication added without documented reason: TAB. LOPIRAMIDE",
+      "field": "TAB. LOPIRAMIDE",
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "12 medication change(s); 10 unexplained/flagged",
+      "field": "",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Thyroid disorder'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p1",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 7,
+          "quote": "K/C/O Thyroid disorder on treatment."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Grade-I fatty liver changes' (Grade-I).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 2,
+          "line_end": 3,
+          "quote": "USG abdomen and pelvis done showed Grade-I fatty liver changes"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Colitis'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 3,
+          "line_end": 4,
+          "quote": "mildly edematous part of ascending colon upto the hepatic flexure- could represent colitis"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Diabetic Ketoacidosis (DKA)'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p3",
+          "page": 3,
+          "line_start": 8,
+          "line_end": 8,
+          "quote": "Diagnosis:\n- DKA"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Mild hepatomegaly with grade 1 fatty infiltration' (mild, grade 1).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p30",
+          "page": 30,
+          "line_start": 14,
+          "line_end": 14,
+          "quote": "Mild hepatomegaly with grade 1 fatty infiltration."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "Diagnosis discrepancy: source says 'Cholelithiasis without cholecystitis' vs draft 'URINARY TRACT INFECTION'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p30",
+          "page": 30,
+          "line_start": 15,
+          "line_end": 15,
+          "quote": "Cholelithiasis without cholecystitis."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "Diagnosis discrepancy: source says 'Mildly bulky bilateral kidneys (suggested pyelonephritis)' (mild) vs draft 'URINARY TRACT INFECTION'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p30",
+          "page": 30,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "Mildly bulky bilateral kidneys. Suggested RFT correlation towards pyelonephritis."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Minimal ascites' (minimal).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p30",
+          "page": 30,
+          "line_start": 17,
+          "line_end": 17,
+          "quote": "Minimal ascites."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Minimal right pleural effusion with underlying subsegmental lung consolidation' (minimal).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p30",
+          "page": 30,
+          "line_start": 18,
+          "line_end": 18,
+          "quote": "Minimal right pleural effusion with underlying subsegmental lung consolidation."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Uncontrolled Type 2 Diabetes Mellitus' (uncontrolled).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p41",
+          "page": 41,
+          "line_start": 1,
+          "line_end": 1,
+          "quote": "Clinical data: Uncontrolled T2 DM"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "Diagnosis discrepancy: source says 'Acute pyelonephritis' (acute) vs draft 'URINARY TRACT INFECTION'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p41",
+          "page": 41,
+          "line_start": 23,
+          "line_end": 23,
+          "quote": "Features likely suggestive of acute pyelonephritis. Suggested contrast study for further evaluation."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Tiny left renal calyceal calculus' (tiny).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p41",
+          "page": 41,
+          "line_start": 24,
+          "line_end": 24,
+          "quote": "Tiny left renal calyceal calculus."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Hepatomegaly'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p41",
+          "page": 41,
+          "line_start": 25,
+          "line_end": 25,
+          "quote": "Hepatomegaly"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Bilateral mild pleural effusion with underlying subsegmental lung consolidation' (mild, bilateral).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p41",
+          "page": 41,
+          "line_start": 28,
+          "line_end": 28,
+          "quote": "Bilateral mild pleural effusion with underlying subsegmental lung consolidation."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Type 2 Diabetes Mellitus (T2DM)'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p42",
+          "page": 42,
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "Diagnosis : T2DM, AFI"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Acute Febrile Illness (AFI)' (acute).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p42",
+          "page": 42,
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "Diagnosis : T2DM, AFI"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Synovitis'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p48",
+          "page": 48,
+          "line_start": 11,
+          "line_end": 11,
+          "quote": "Final Diagnosis:\n- 9 synovitis"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Sinus Tachycardia'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p33",
+          "page": 33,
+          "line_start": 40,
+          "line_end": 40,
+          "quote": "Sinus Tachycardia (HR-149bpm)"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Tricuspid Regurgitation (TR) - Mild' (mild).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p33",
+          "page": 33,
+          "line_start": 48,
+          "line_end": 48,
+          "quote": "❖ TR-MILD"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Aortic Regurgitation (AR) - Trivial' (trivial).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p33",
+          "page": 33,
+          "line_start": 47,
+          "line_end": 47,
+          "quote": "❖ AR/MR-TRIVIAL"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Diagnosis asserted in record but absent from draft diagnoses: 'Mitral Regurgitation (MR) - Trivial' (trivial).",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p33",
+          "page": 33,
+          "line_start": 47,
+          "line_end": 47,
+          "quote": "❖ AR/MR-TRIVIAL"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "Diagnosis discrepancy: source says 'Pyelonephritis (bilateral)' (bilateral) vs draft 'URINARY TRACT INFECTION'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p54",
+          "page": 54,
+          "line_start": 11,
+          "line_end": 11,
+          "quote": "B/c Pyelonephritis"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "Diagnosis discrepancy: source says 'Bilateral Pyelonephritis' (bilateral) vs draft 'URINARY TRACT INFECTION'.",
+      "field": "diagnoses",
+      "evidence": [
+        {
+          "doc_id": "p56",
+          "page": 56,
+          "line_start": 10,
+          "line_end": 10,
+          "quote": "B/L Polynephritis"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "8 severity/kind discrepancy(ies); 18 omission(s)",
+      "field": "",
+      "evidence": []
+    },
+    {
+      "severity": "moderate",
+      "category": "pending",
+      "message": "Pending result 'Urine culture and sensitivity sent- report awaited' appears RESOLVED in the record (result: 'NO SIGNIFICANT BACTERIURIA. Colony count: Less Than 10,000 CFU/ML' on page 41) — reconcile rather than copy 'awaited'.",
+      "field": "pending_results",
+      "evidence": [
+        {
+          "doc_id": "p1",
+          "page": 1,
+          "line_start": 22,
+          "line_end": 22,
+          "quote": "urine culture and sensitivity sent- report awaited."
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 28,
+          "line_end": 28,
+          "quote": "Urine culture and sensitivity sent- report awaited."
+        },
+        {
+          "doc_id": "p41",
+          "page": 41,
+          "line_start": 29,
+          "line_end": 31,
+          "quote": "SAMPLE : URINE FOR CULTURE AND SENSITIVITY-\nREPORT : NO SIGNIFICANT BACTERIURIA.\nColony count : Less Than 10,000 CFU/ML"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "pending",
+      "message": "Pending result 'USG Abdomen & Pelvis done - Report Awaited' appears RESOLVED in the record (result: 'Grade-I fatty liver changes and mildly edematous part of ascending colon upto the hepatic flexure- could represent colitis' on page 2) — reconcile rather than copy 'awaited'.",
+      "field": "pending_results",
+      "evidence": [
+        {
+          "doc_id": "p69",
+          "page": 69,
+          "line_start": 18,
+          "line_end": 19,
+          "quote": "USG Abdomen & Pelvis done by doctor                                Report Awaited"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 4,
+          "quote": "USG abdomen and pelvis done showed Grade-I fatty liver changes and mildly edematous part of ascending colon upto the hepatic flexure- could represent colitis."
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "pending",
+      "message": "Pending result 'Blood culture and Urine culture sent to lab - Report due' appears RESOLVED in the record (result: 'NO SIGNIFICANT BACTERIURIA. Colony count: Less Than 10,000 CFU/ML' on page 41) — reconcile rather than copy 'awaited'.",
+      "field": "pending_results",
+      "evidence": [
+        {
+          "doc_id": "p70",
+          "page": 70,
+          "line_start": 4,
+          "line_end": 6,
+          "quote": "Bld Cls and Urin cls Send to\nlab Report due."
+        },
+        {
+          "doc_id": "p41",
+          "page": 41,
+          "line_start": 29,
+          "line_end": 31,
+          "quote": "SAMPLE : URINE FOR CULTURE AND SENSITIVITY-\nREPORT : NO SIGNIFICANT BACTERIURIA.\nColony count : Less Than 10,000 CFU/ML"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "3 pending result(s) already resolved in record",
+      "field": "",
+      "evidence": []
+    },
+    {
+      "severity": "moderate",
+      "category": "ambiguous_date",
+      "message": "Ambiguous admission date '06-2-26': could be 6 of month 2 or 2 of month 6 (DD/MM vs MM/DD).",
+      "field": "admission_date",
+      "evidence": [
+        {
+          "doc_id": "p16",
+          "page": 16,
+          "line_start": 3,
+          "line_end": 3,
+          "quote": "Date & Time of Nursing Initial Assessment: 06-2-26  0141 General Consent Signed: Yes / No"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "conflict",
+      "message": "1 date issue(s) flagged",
+      "field": "",
+      "evidence": []
+    },
+    {
+      "severity": "moderate",
+      "category": "unverified",
+      "message": "Source quote does not entail value for 'hospital_course' (value: \"She was treated with IV fluids, IV antibiotics, IV PPI's, IV antiemetics and other supportive measures.\"); downgraded to pending for clinician review.",
+      "field": "hospital_course",
+      "evidence": [
+        {
+          "doc_id": "p1",
+          "page": 1,
+          "line_start": 22,
+          "line_end": 22,
+          "quote": "She was treated with IV fluids,"
+        },
+        {
+          "doc_id": "p2",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 1,
+          "quote": "IV antibiotics, IV PPI's, IV antiemetics and other supportive measures."
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "unverified",
+      "message": "Source quote does not entail value for 'hospital_course' (value: 'Patient presented to ER with fever and general weakness; IV cannulation done on right hand (18G).'); downgraded to pending for clinician review.",
+      "field": "hospital_course",
+      "evidence": [
+        {
+          "doc_id": "p17",
+          "page": 17,
+          "line_start": 8,
+          "line_end": 13,
+          "quote": "patient complaints to fever and general weakness.\n→ patient conscious and oriented.\n→ patient checked the vital sign and greaded in ER chart.\n→ patient seen by dr.\n→ patient IV cannulation done on a (18) hand."
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "unverified",
+      "message": "Source quote does not entail value for 'hospital_course' (value: 'IV medications given in ER.'); downgraded to pending for clinician review.",
+      "field": "hospital_course",
+      "evidence": [
+        {
+          "doc_id": "p17",
+          "page": 17,
+          "line_start": 14,
+          "line_end": 14,
+          "quote": "patient IV medications given."
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "unverified",
+      "message": "Source quote does not entail value for 'hospital_course' (value: 'ECG done in ER.'); downgraded to pending for clinician review.",
+      "field": "hospital_course",
+      "evidence": [
+        {
+          "doc_id": "p17",
+          "page": 17,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "patient ECG done."
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "unverified",
+      "message": "Source quote does not entail value for 'hospital_course' (value: 'Patient temperature 102°F at 2:81 (monitoring chart).'); downgraded to pending for clinician review.",
+      "field": "hospital_course",
+      "evidence": [
+        {
+          "doc_id": "p59",
+          "page": 59,
+          "line_start": 4,
+          "line_end": 4,
+          "quote": "2:81 [ILLEGIBLE] 4pm 102.2 135bpm"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "unverified",
+      "message": "Source quote does not entail value for 'hospital_course' (value: 'Patient temperature 99.1F at 6:45pm; informed to duty doctor and patient sponge bath given.'); downgraded to pending for clinician review.",
+      "field": "hospital_course",
+      "evidence": [
+        {
+          "doc_id": "p20",
+          "page": 20,
+          "line_start": 27,
+          "line_end": 30,
+          "quote": "Patient Temperature Checked\nTemperature is 99.1F Infom\n6:15PM to Duty doctor and patient\nspung bath given"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "unverified",
+      "message": "Source quote does not entail value for 'hospital_course' (value: 'Patient temperature 10.8P (likely 100.8°F) at 11PM; informed MVI; advice given.'); downgraded to pending for clinician review.",
+      "field": "hospital_course",
+      "evidence": [
+        {
+          "doc_id": "p19",
+          "page": 19,
+          "line_start": 7,
+          "line_end": 9,
+          "quote": "11PM          PATIENT TEMP 10.8P TO\nINFORM MVI RELEAST\nEST TO ADVICE"
+        }
+      ]
+    },
+    {
+      "severity": "moderate",
+      "category": "unverified",
+      "message": "Source quote does not entail value for 'hospital_course' (value: 'USG Abdomen & Pelvis done bedside; report awaited.'); downgraded to pending for clinician review.",
+      "field": "hospital_course",
+      "evidence": [
+        {
+          "doc_id": "p69",
+          "page": 69,
+          "line_start": 18,
+          "line_end": 19,
+          "quote": "USG Abdomen & Pelvis done by\ndoctor                                Report Awaited"
+        }
+      ]
+    },
+    {
+      "severity": "critical",
+      "category": "safety",
+      "message": "Critical/abnormal value: sodium 114.0mmol/L is low (critical).",
+      "field": "sodium",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "Critical/abnormal value: potassium 2.65mmol/L is low (abnormal).",
+      "field": "potassium",
+      "evidence": []
+    },
+    {
+      "severity": "critical",
+      "category": "safety",
+      "message": "Critical/abnormal value: glucose 443.0mg/dL is high (critical).",
+      "field": "glucose",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "Critical/abnormal value: sodium 127.0mmol/L is low (abnormal).",
+      "field": "sodium",
+      "evidence": []
+    },
+    {
+      "severity": "critical",
+      "category": "safety",
+      "message": "Critical/abnormal value: systolic_bp 87.0mmHg is low (critical).",
+      "field": "systolic_bp",
+      "evidence": []
+    },
+    {
+      "severity": "critical",
+      "category": "safety",
+      "message": "Critical/abnormal value: systolic_bp 64.0mmHg is low (critical).",
+      "field": "systolic_bp",
+      "evidence": []
+    },
+    {
+      "severity": "moderate",
+      "category": "interaction",
+      "message": "Potential drug interaction (moderate): ofloxacin+tinidazole + ondansetron — Additive QT-interval prolongation (fluoroquinolone + 5-HT3 antagonist).",
+      "field": "discharge_medications",
+      "evidence": []
+    },
+    {
+      "severity": "moderate",
+      "category": "interaction",
+      "message": "Potential drug interaction (moderate): ofloxacin + ondansetron — Additive QT-interval prolongation (fluoroquinolone + 5-HT3 antagonist).",
+      "field": "discharge_medications",
+      "evidence": []
+    },
+    {
+      "severity": "moderate",
+      "category": "interaction",
+      "message": "Potential drug interaction (moderate): loperamide + ondansetron — Additive QT-interval prolongation.",
+      "field": "discharge_medications",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "High-risk medication stopped without documented reason: Inj- Meropenem (antibiotic (carbapenem)). high-risk drug stopped",
+      "field": "medication_changes",
+      "evidence": [
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "Inj- Meropenem 1gm, Inj-Heppy Nase"
+        },
+        {
+          "doc_id": "p8",
+          "page": 8,
+          "line_start": 16,
+          "line_end": 16,
+          "quote": "Inj- Meropenem 1gm, Inj-Heppy Nase"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "High-risk medication stopped without documented reason: H.ACTRAPID (insulin (short-acting)). high-risk drug stopped",
+      "field": "medication_changes",
+      "evidence": [
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 27,
+          "line_end": 27,
+          "quote": "H.ACTRAPID."
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 29,
+          "line_end": 29,
+          "quote": "10 unit"
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 31,
+          "line_end": 31,
+          "quote": "Route                            s|c"
+        },
+        {
+          "doc_id": "p43",
+          "page": 43,
+          "line_start": 32,
+          "line_end": 32,
+          "quote": "Freq                             1-1-1"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "High-risk medication stopped without documented reason: LANTUS (insulin (long-acting)). high-risk drug stopped",
+      "field": "medication_changes",
+      "evidence": [
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 9,
+          "line_end": 9,
+          "quote": "LANTUS"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 10,
+          "line_end": 10,
+          "quote": "Dose                                 10 U"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 11,
+          "line_end": 11,
+          "quote": "Route                                SLC"
+        },
+        {
+          "doc_id": "p44",
+          "page": 44,
+          "line_start": 12,
+          "line_end": 12,
+          "quote": "Freq                                 OD."
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "safety",
+      "message": "High-risk medication stopped without documented reason: Insulin (H.R) (insulin). high-risk drug stopped",
+      "field": "medication_changes",
+      "evidence": [
+        {
+          "doc_id": "p25",
+          "page": 25,
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Insulin dose | 22U H.R"
+        },
+        {
+          "doc_id": "p25",
+          "page": 25,
+          "line_start": 6,
+          "line_end": 6,
+          "quote": "Insulin dose | 22U H.R"
+        }
+      ]
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: Diabetic Ketoacidosis (DKA) — listed as ER diagnosis (kind=diagnosis) [source p.3]",
+      "field": "diagnosis",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: Diabetes mellitus — evidenced by DKA diagnosis, markedly elevated blood glucose, insulin dosing chart, and glucose monitoring (kind=diagnosis) [source p.3]",
+      "field": "diagnosis",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: BP 87/50 mmHg on ER arrival — hypotension/critical vital (kind=critical_vital) [source p.3]",
+      "field": "critical_vital",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: Pulse 116 bpm on ER arrival — tachycardia (kind=critical_vital) [source p.3]",
+      "field": "critical_vital",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: Blood glucose 443 mg/dL on ER arrival (kind=critical_vital) [source p.3]",
+      "field": "critical_vital",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: GRBS 448 mg/dL on nursing admission assessment (kind=critical_vital) [source p.16]",
+      "field": "critical_vital",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: Random Blood Sugar (RBS) 496.00 mg/dL (reference 80–140 mg/dL) — critically elevated (kind=abnormal_lab) [source p.27]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: Serum Chloride 84.90 mmol/L (reference 90–108 mmol/L) — low (kind=abnormal_lab) [source p.27]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: ABG Sodium [Na+] 114 mmol/L (reference 136–146 mmol/L) — critically low (kind=abnormal_lab) [source p.28]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: ABG Potassium [K+] 2.65 mmol/L (reference 3.4–4.5 mmol/L) — hypokalaemia (kind=abnormal_lab) [source p.28]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: ABG cCalcium 0.71 mmol/L (reference 1.15–1.33 mmol/L) — critically low ionised calcium (kind=abnormal_lab) [source p.28]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: ABG pCO2 32.00 mmHg — low, consistent with respiratory compensation (kind=abnormal_lab) [source p.28]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: ABG HCO3 19.20 mmol/L — low, metabolic acidosis component (kind=abnormal_lab) [source p.28]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: ABG pO2 72 mmHg — borderline low (kind=abnormal_lab) [source p.28]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: Serum Creatinine elevated at 1.65 mg/dL on initial admission labs (subsequently improved to 1.17 mg/dL — normalised) (kind=abnormal_lab) [source p.1]",
+      "field": "abnormal_lab",
+      "evidence": []
+    },
+    {
+      "severity": "high",
+      "category": "omission",
+      "message": "Salient finding may be omitted: Patient admitted to HDU/SPDU (High Dependency Unit / Step-down Progressive Care Unit) (kind=clinical_event) [source p.17]",
+      "field": "clinical_event",
+      "evidence": []
+    }
+  ],
+  "finalized": false
+}

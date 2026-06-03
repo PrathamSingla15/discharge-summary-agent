@@ -1,0 +1,170 @@
+{
+  "r_total": 0.8390247588545905,
+  "safety_gate": 1.0,
+  "faithfulness": 0.9941176470588234,
+  "completeness": 0.7117132929121016,
+  "edit_burden": 0.28713917420557816,
+  "section_match_rate": 0.7068627450980393,
+  "per_section": {
+    "demographics.name": {
+      "section": "demographics.name",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "demographics.age": {
+      "section": "demographics.age",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "demographics.sex": {
+      "section": "demographics.sex",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "demographics.mrn": {
+      "section": "demographics.mrn",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "demographics.weight": {
+      "section": "demographics.weight",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "admission_date": {
+      "section": "admission_date",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "discharge_date": {
+      "section": "discharge_date",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "discharge_condition": {
+      "section": "discharge_condition",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "principal_diagnoses": {
+      "section": "principal_diagnoses",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "secondary_diagnoses": {
+      "section": "secondary_diagnoses",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "hospital_course": {
+      "section": "hospital_course",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 0.02531645569620253,
+      "edit_burden": 0.9882387106140571,
+      "section_match_rate": 0.016666666666666666,
+      "r_section": 0.46121301737085946
+    },
+    "procedures": {
+      "section": "procedures",
+      "safety_gate": 1.0,
+      "faithfulness": 0.9,
+      "completeness": 0.023809523809523808,
+      "edit_burden": 0.9773109243689266,
+      "section_match_rate": 0.0,
+      "r_section": 0.417871148459548
+    },
+    "allergies": {
+      "section": "allergies",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 0.0,
+      "edit_burden": 0.9999999999850746,
+      "section_match_rate": 0.0,
+      "r_section": 0.45000000000298507
+    },
+    "follow_up": {
+      "section": "follow_up",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 0.05,
+      "edit_burden": 0.9158163265294441,
+      "section_match_rate": 0.0,
+      "r_section": 0.4843367346941112
+    },
+    "pending_results": {
+      "section": "pending_results",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 0.0,
+      "edit_burden": 0.9999999999973262,
+      "section_match_rate": 0.0,
+      "r_section": 0.45000000000053475
+    },
+    "discharge_medications": {
+      "section": "discharge_medications",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    },
+    "medication_changes": {
+      "section": "medication_changes",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 1.0
+    }
+  },
+  "safety_violations": [],
+  "feedback": "hospital_course: reviewer modified 1 (e.g. 'Stool routine done showed 2-3/hpf of red blood ce…' → 'Stool routine: 2-3/hpf red blood cells, plenty/hp…'); reviewer deleted 58 DISTINCT fact(s) (e.g. 'Patient presented to us with above mentioned comp…'); reviewer ADDED 19 (e.g. 'Patient presented to the Emergency Room with feve…')\nprocedures: reviewer modified 1 (e.g. 'ABG (Arterial Blood Gas) with Lactate' → 'Arterial Blood Gas with lactate'); reviewer deleted 32 DISTINCT fact(s) + 1 dup (e.g. 'IV Canulization done in left hand 20g'); reviewer ADDED 9 (e.g. 'Intravenous cannulation')\nallergies: reviewer deleted 5 DISTINCT fact(s) + 2 dup (e.g. 'NOT known'); reviewer ADDED 1 (e.g. 'No known allergies documented')\nfollow_up: reviewer modified 1 (e.g. 'Review immediately in case of fever, loose stools…' → 'Review immediately in case of fever, loose stools…'); reviewer deleted 10 DISTINCT fact(s) (e.g. 'Urine culture and sensitivity sent- report awaite…'); reviewer ADDED 9 (e.g. 'Review on 09.03.2026 with complete blood count.')\npending_results: reviewer deleted 6 DISTINCT fact(s) (e.g. 'Urine culture and sensitivity sent- report awaited'); reviewer ADDED 6 (e.g. 'Urine culture and sensitivity')",
+  "weights": {
+    "faithfulness": 0.45,
+    "completeness": 0.35,
+    "edit_burden": 0.2
+  }
+}

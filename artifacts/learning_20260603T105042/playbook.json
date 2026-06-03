@@ -1,0 +1,14 @@
+{
+  "lessons": [
+    {
+      "module": "extract.demographics",
+      "diagnosis": "No weakness detected — all metrics are perfect and the draft was accepted unchanged, so no edit is warranted.",
+      "corrected_behavior": "surgical prompt rewrite (see new_prompt_text)",
+      "new_prompt_text": "patient name, age, sex/gender, MRN/IP number, and body weight",
+      "axis": "faithfulness",
+      "safety_relevant": true,
+      "provenance": "patient-2 / iter 1",
+      "iteration": 1
+    }
+  ]
+}

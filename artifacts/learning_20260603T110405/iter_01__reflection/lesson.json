@@ -1,0 +1,10 @@
+{
+  "module": "extract.allergies",
+  "diagnosis": "The agent extracted 7 distinct \"NOT known\" entries (plus 14 duplicates) instead of collapsing them into one consolidated statement, causing the clinician to delete all 21 and add a single canonical entry.",
+  "corrected_behavior": "surgical prompt rewrite (see new_prompt_text)",
+  "new_prompt_text": "documented allergies — deduplicate repeated entries into one; preserve the wording EXACTLY (e.g. 'not known' stays 'not known', never rewrite as NKDA/nil); if none documented, output 'No known allergies documented'",
+  "axis": "completeness",
+  "safety_relevant": false,
+  "provenance": "patient-2 / iter 1",
+  "iteration": 1
+}

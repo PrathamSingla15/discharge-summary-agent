@@ -1,0 +1,19 @@
+{
+  "_comment": "Critical-value thresholds + escalation rules for the critical-value detector. Units are conventional. Direction-aware.",
+  "analytes": {
+    "sodium":     {"unit": "mmol/L", "low_critical": 125, "low": 130, "high": 150, "high_critical": 160, "aliases": ["na", "s.sodium", "serum sodium"]},
+    "potassium":  {"unit": "mmol/L", "low_critical": 2.5, "low": 3.5, "high": 5.5, "high_critical": 6.5, "aliases": ["k", "k+", "s.potassium"]},
+    "glucose":    {"unit": "mg/dL",  "low_critical": 54,  "low": 70,  "high": 200, "high_critical": 400, "aliases": ["rbs", "grbs", "random blood sugar", "blood sugar"]},
+    "creatinine": {"unit": "mg/dL",  "high": 1.4, "high_critical": 3.0, "aliases": ["creat", "s.creatinine", "serum creatinine"]},
+    "crp":        {"unit": "mg/L",   "high": 10,  "high_critical": 100, "aliases": ["c-reactive protein"]},
+    "hemoglobin": {"unit": "g/dL",   "low": 11,   "low_critical": 7, "aliases": ["hb", "haemoglobin"]},
+    "systolic_bp":{"unit": "mmHg",   "low_critical": 90, "low": 100, "aliases": ["sbp", "systolic"]}
+  },
+  "escalation_rules": {
+    "_comment": "Non-numeric safety triggers handled by the critical-value detector / med reconciliation.",
+    "unexplained_stop_high_risk_classes": ["insulin", "insulin (long-acting)", "insulin (short-acting)", "anticoagulant", "antibiotic (carbapenem)", "antibiotic"],
+    "documented_hypotension": true,
+    "any_drug_interaction": true,
+    "diagnosis_omission": true
+  }
+}

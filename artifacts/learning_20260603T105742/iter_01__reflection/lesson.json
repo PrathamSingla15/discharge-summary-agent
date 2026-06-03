@@ -1,0 +1,10 @@
+{
+  "module": "extract.allergies",
+  "diagnosis": "No mutation applied to 'allergies': rewrite exceeded the 1.10x length budget (150>129).",
+  "corrected_behavior": "(unchanged — prompt kept as-is)",
+  "new_prompt_text": "documented allergies — preserve the wording EXACTLY (e.g. 'not known' stays 'not known', never rewrite it as NKDA/nil)",
+  "axis": "completeness",
+  "safety_relevant": false,
+  "provenance": "patient-2 / iter 1",
+  "iteration": 1
+}

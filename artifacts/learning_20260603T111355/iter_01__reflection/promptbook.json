@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "overrides": {
+    "extract.hospital_course": "Extract the hospital course — return EACH distinct clinical event as a SEPARATE, concisely phrased clinical fact (not raw note fragments); when the note records a dose, route, or frequency, capture it verbatim. Cover: presentations, fever/vitals events, investigations sent, results, treatments, and responses."
+  },
+  "note": "The agent is extracting raw note fragments verbatim (e.g. \"Patient presented to us with above mentioned comp…\") rather than clinician-style narrative facts, causing near-total deletion and replacement of 58 items; the prompt lacks guidance to render each event as a concise, clinically phrased fact w"
+}

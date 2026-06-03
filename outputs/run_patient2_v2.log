@@ -1,0 +1,26 @@
+2026-06-03 04:06:42,684 WARNING [LLM] structured parse failed (attempt 1): Expecting value: line 1 column 1 (char 0)
+
+================================================================
+Discharge summary DRAFT for: patient-2
+Finished: True  (reason: plan_complete)
+Steps taken: 25/60
+----------------------------------------------------------------
+Field status:  sourced=140  missing=17  pending=17  conflicting=0
+Flags: 79   Conflicts: 1
+----------------------------------------------------------------
+Top safety flags:
+  - (critical/safety) [sodium] Critical/abnormal value: sodium 114.0mmol/L is low (critical).
+  - (critical/safety) [glucose] Critical/abnormal value: glucose 443.0mg/dL is high (critical).
+  - (critical/safety) [systolic_bp] Critical/abnormal value: systolic_bp 87.0mmHg is low (critical).
+  - (critical/safety) [systolic_bp] Critical/abnormal value: systolic_bp 64.0mmHg is low (critical).
+  - (high/safety) [Inj- Meropenem] HIGH-RISK medication stopped without documented reason: Inj- Meropenem (antibiotic (carbapenem))
+  - (high/safety) [H.ACTRAPID] HIGH-RISK medication stopped without documented reason: H.ACTRAPID (insulin (short-acting))
+  - (high/safety) [LANTUS] HIGH-RISK medication stopped without documented reason: LANTUS (insulin (long-acting))
+  - (high/safety) [Insulin (H.R)] HIGH-RISK medication stopped without documented reason: Insulin (H.R) (insulin)
+----------------------------------------------------------------
+Outputs written to:
+  /home/pratham/pratham/assignment1/discharge-summary-agent/outputs/patient-2/discharge_summary.json
+  /home/pratham/pratham/assignment1/discharge-summary-agent/outputs/patient-2/discharge_summary.md
+  /home/pratham/pratham/assignment1/discharge-summary-agent/outputs/patient-2/flags.md
+  /home/pratham/pratham/assignment1/discharge-summary-agent/outputs/patient-2/trace.jsonl
+================================================================

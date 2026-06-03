@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "overrides": {
+    "extract.allergies": "documented allergies — preserve the wording EXACTLY (e.g. 'not known' stays 'not known', never rewrite it as NKDA/nil)"
+  },
+  "note": "No mutation applied to 'allergies': rewrite exceeded the 1.10x length budget (150>129)."
+}

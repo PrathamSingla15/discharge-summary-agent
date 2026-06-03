@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "overrides": {
+    "extract.demographics": "patient name, age, sex/gender, MRN/IP number, and body weight"
+  },
+  "note": "No weakness detected — all metrics are perfect and the draft was accepted unchanged, so no edit is warranted."
+}

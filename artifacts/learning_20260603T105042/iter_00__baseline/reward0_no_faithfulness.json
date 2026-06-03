@@ -1,0 +1,170 @@
+{
+  "r_total": 0.9999999999999998,
+  "safety_gate": 1.0,
+  "faithfulness": 1.0,
+  "completeness": 1.0,
+  "edit_burden": 0.0,
+  "section_match_rate": 1.0,
+  "per_section": {
+    "demographics.name": {
+      "section": "demographics.name",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "demographics.age": {
+      "section": "demographics.age",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "demographics.sex": {
+      "section": "demographics.sex",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "demographics.mrn": {
+      "section": "demographics.mrn",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "demographics.weight": {
+      "section": "demographics.weight",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "admission_date": {
+      "section": "admission_date",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "discharge_date": {
+      "section": "discharge_date",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "discharge_condition": {
+      "section": "discharge_condition",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "principal_diagnoses": {
+      "section": "principal_diagnoses",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "secondary_diagnoses": {
+      "section": "secondary_diagnoses",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "hospital_course": {
+      "section": "hospital_course",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "procedures": {
+      "section": "procedures",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "allergies": {
+      "section": "allergies",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "follow_up": {
+      "section": "follow_up",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "pending_results": {
+      "section": "pending_results",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "discharge_medications": {
+      "section": "discharge_medications",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    },
+    "medication_changes": {
+      "section": "medication_changes",
+      "safety_gate": 1.0,
+      "faithfulness": 1.0,
+      "completeness": 1.0,
+      "edit_burden": 0.0,
+      "section_match_rate": 1.0,
+      "r_section": 0.9999999999999999
+    }
+  },
+  "safety_violations": [],
+  "feedback": "no edits: draft accepted as-is",
+  "weights": {
+    "faithfulness": 0.0,
+    "completeness": 0.6363636363636362,
+    "edit_burden": 0.36363636363636365
+  }
+}

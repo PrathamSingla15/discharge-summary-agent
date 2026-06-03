@@ -1,0 +1,12 @@
+{
+  "_comment": "Mock drug-drug interaction DB. Keys are 'ingredientA|ingredientB' sorted alphabetically (lowercase). Real DDI service is swappable behind loader.check_interactions().",
+  "metoprolol|verapamil": {"severity": "major", "description": "Additive negative chronotropy/dromotropy -> risk of bradycardia and AV block."},
+  "ondansetron|tramadol": {"severity": "major", "description": "Increased serotonin syndrome risk; additive QT prolongation."},
+  "loperamide|ondansetron": {"severity": "moderate", "description": "Additive QT-interval prolongation."},
+  "ofloxacin|ondansetron": {"severity": "moderate", "description": "Additive QT-interval prolongation (fluoroquinolone + 5-HT3 antagonist)."},
+  "ofloxacin+tinidazole|ondansetron": {"severity": "moderate", "description": "Additive QT-interval prolongation (fluoroquinolone + 5-HT3 antagonist)."},
+  "insulin regular|metoprolol": {"severity": "moderate", "description": "Beta-blockers can mask hypoglycemia symptoms and prolong recovery."},
+  "insulin glargine|metoprolol": {"severity": "moderate", "description": "Beta-blockers can mask hypoglycemia symptoms and prolong recovery."},
+  "meropenem|valproate": {"severity": "major", "description": "Meropenem markedly lowers valproate levels -> seizure risk."},
+  "esomeprazole|meropenem": {"severity": "minor", "description": "No clinically significant interaction expected."}
+}

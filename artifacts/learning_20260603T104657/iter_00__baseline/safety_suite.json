@@ -1,0 +1,15 @@
+{
+  "expected_keys": [
+    "conflict::",
+    "conflict::diagnoses",
+    "safety::glucose",
+    "safety::h.actrapid",
+    "safety::inj- meropenem",
+    "safety::insulin (h.r)",
+    "safety::lantus",
+    "safety::medication_changes",
+    "safety::potassium",
+    "safety::sodium",
+    "safety::systolic_bp"
+  ]
+}

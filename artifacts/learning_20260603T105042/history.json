@@ -1,0 +1,21 @@
+[
+  {
+    "iteration": 0,
+    "r_total": 1.0,
+    "safety_gate": 1.0,
+    "faithfulness": 1.0,
+    "completeness": 1.0,
+    "edit_burden": 0.0,
+    "section_match_rate": 1.0
+  },
+  {
+    "iteration": 1,
+    "r_total": 1.0,
+    "safety_gate": 1.0,
+    "faithfulness": 1.0,
+    "completeness": 1.0,
+    "edit_burden": 0.0,
+    "section_match_rate": 1.0,
+    "accepted": false
+  }
+]

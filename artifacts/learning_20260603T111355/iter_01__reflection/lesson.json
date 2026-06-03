@@ -1,0 +1,10 @@
+{
+  "module": "extract.hospital_course",
+  "diagnosis": "The agent is extracting raw note fragments verbatim (e.g. \"Patient presented to us with above mentioned comp…\") rather than clinician-style narrative facts, causing near-total deletion and replacement of 58 items; the prompt lacks guidance to render each event as a concise, clinically phrased fact w",
+  "corrected_behavior": "surgical prompt rewrite (see new_prompt_text)",
+  "new_prompt_text": "Extract the hospital course — return EACH distinct clinical event as a SEPARATE, concisely phrased clinical fact (not raw note fragments); when the note records a dose, route, or frequency, capture it verbatim. Cover: presentations, fever/vitals events, investigations sent, results, treatments, and responses.",
+  "axis": "edit_burden",
+  "safety_relevant": false,
+  "provenance": "patient-2 / iter 1",
+  "iteration": 1
+}

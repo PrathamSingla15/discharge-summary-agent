@@ -1,0 +1,34 @@
+2026-06-03 03:48:22,256 WARNING [TOOL] extract_section timed out after 60.0s
+2026-06-03 03:49:22,258 WARNING [TOOL] extract_section timed out after 60.0s
+2026-06-03 03:50:22,260 WARNING [TOOL] extract_section timed out after 60.0s
+2026-06-03 03:51:55,144 WARNING [TOOL] extract_section timed out after 60.0s
+2026-06-03 03:52:55,145 WARNING [TOOL] extract_section timed out after 60.0s
+2026-06-03 03:53:55,148 WARNING [TOOL] extract_section timed out after 60.0s
+2026-06-03 03:56:10,180 WARNING [LLM] structured parse failed (attempt 1): Expecting value: line 1 column 1 (char 0)
+2026-06-03 03:56:30,760 WARNING [TOOL] reconcile_pending timed out after 60.0s
+2026-06-03 03:56:30,765 WARNING [LLM] structured parse failed (attempt 1): Expecting value: line 1 column 1 (char 0)
+
+================================================================
+Discharge summary DRAFT for: patient-2
+Finished: True  (reason: plan_complete)
+Steps taken: 29/60
+----------------------------------------------------------------
+Field status:  sourced=72  missing=4  pending=6  conflicting=0
+Flags: 78   Conflicts: 1
+----------------------------------------------------------------
+Top safety flags:
+  - (critical/safety) [glucose] Critical/abnormal value: glucose 443.0mg/dL is high (critical).
+  - (critical/safety) [systolic_bp] Critical/abnormal value: systolic_bp 87.0mmHg is low (critical).
+  - (critical/safety) [systolic_bp] Critical/abnormal value: systolic_bp 64.0mmHg is low (critical).
+  - (high/omission) [diagnoses] Diagnosis asserted in record but absent from draft diagnoses: 'Thyroid disorder'.
+  - (high/omission) [diagnoses] Diagnosis asserted in record but absent from draft diagnoses: 'Grade-I fatty liver changes' (Grade-I
+  - (high/omission) [diagnoses] Diagnosis asserted in record but absent from draft diagnoses: 'Colitis'.
+  - (high/omission) [diagnoses] Diagnosis asserted in record but absent from draft diagnoses: 'Diabetic Ketoacidosis (DKA)'.
+  - (high/omission) [diagnoses] Diagnosis asserted in record but absent from draft diagnoses: 'Mild hepatomegaly with grade 1 fatty 
+----------------------------------------------------------------
+Outputs written to:
+  /home/pratham/pratham/assignment1/discharge-summary-agent/outputs/patient-2/discharge_summary.json
+  /home/pratham/pratham/assignment1/discharge-summary-agent/outputs/patient-2/discharge_summary.md
+  /home/pratham/pratham/assignment1/discharge-summary-agent/outputs/patient-2/flags.md
+  /home/pratham/pratham/assignment1/discharge-summary-agent/outputs/patient-2/trace.jsonl
+================================================================

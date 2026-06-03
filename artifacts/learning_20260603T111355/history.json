@@ -1,0 +1,21 @@
+[
+  {
+    "iteration": 0,
+    "r_total": 0.8469485594216991,
+    "safety_gate": 1.0,
+    "faithfulness": 0.9950980392156863,
+    "completeness": 0.7306149732620321,
+    "edit_burden": 0.2828039943353546,
+    "section_match_rate": 0.7169962102488054
+  },
+  {
+    "iteration": 1,
+    "r_total": 0.8511056872963343,
+    "safety_gate": 1.0,
+    "faithfulness": 0.9953798248995587,
+    "completeness": 0.7359276912345966,
+    "edit_burden": 0.2719496292028798,
+    "section_match_rate": 0.7160158180919426,
+    "accepted": true
+  }
+]
