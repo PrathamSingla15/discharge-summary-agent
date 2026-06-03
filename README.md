@@ -7,8 +7,6 @@ The repository has two parts, both built and verified:
 - **Part 1 — the agent** (required): a scanned PDF becomes a source-grounded `DischargeSummaryDraft`, a set of review flags, and a full step trace.
 - **Part 2 — learning from doctor edits** (stretch): a reflection loop turns a simulated clinician's edits into a measurable reward and improves the agent's prompts, with model weights frozen.
 
-📹 **Demo video:** _‹TODO before submission — a live run on the patient, a step-trace walk-through, and a moment where the agent flags/escalates rather than guesses (task §5)›_  ·  📐 Design rationale: [`../design.md`](../design.md), [`../design_part2.md`](../design_part2.md)  ·  📝 Problem + dataset decode: [`../task.md`](../task.md)
-
 ---
 
 ## TL;DR
@@ -178,7 +176,7 @@ A few representative `flags.md` lines from the same run:
 
 ## Part 2 — Learning from doctor edits
 
-Part 2 closes the loop: it learns from the edits a clinician makes to a Part-1 draft, so future drafts need fewer corrections. The thing that improves is **not** the model (weights stay frozen) but a versioned **`PromptBook`** (prompt overrides) plus a **`Playbook`** (correction lessons). With no active PromptBook, Part 1 behaves exactly as before, a zero-risk default. Full spec: [`../design_part2.md`](../design_part2.md); usage: [`discharge_agent/learning/README.md`](discharge_agent/learning/README.md).
+Part 2 closes the loop: it learns from the edits a clinician makes to a Part-1 draft, so future drafts need fewer corrections. The thing that improves is **not** the model (weights stay frozen) but a versioned **`PromptBook`** (prompt overrides) plus a **`Playbook`** (correction lessons). With no active PromptBook, Part 1 behaves exactly as before, a zero-risk default. Usage: [`discharge_agent/learning/README.md`](discharge_agent/learning/README.md).
 
 ### The loop
 
@@ -213,8 +211,6 @@ flowchart TB
 ```
 
 **How to read it.** The agent runs with the current prompts (①); the hidden reviewer edits that draft and the reward scores those edits (②); the reflector turns the textual feedback into one prompt change, which must clear the safety-and-improvement gate (③); an accepted change becomes the next `PromptBook`, so the cycle repeats (④). The demo runs **one turn** of this cycle (k = 0 → 1); `--iters N` repeats it.
-
-> All diagrams in this README are **Mermaid**. GitHub renders them inline. In VS Code, install the *Markdown Preview Mermaid Support* extension (or just view the file on GitHub) so they appear as diagrams rather than as code.
 
 ### Reward design [D1] — the centerpiece
 
@@ -336,5 +332,3 @@ tests/                135 unit tests (LLMs mocked)
 - Add a measured faithfulness score (FActScore / Ragas style) so "no fabrication" carries a number, and wire OpenTelemetry / Langfuse tracing.
 
 ---
-
-*Design docs: [`../design.md`](../design.md) · [`../design_part2.md`](../design_part2.md). Part-2 usage: [`discharge_agent/learning/README.md`](discharge_agent/learning/README.md).*
