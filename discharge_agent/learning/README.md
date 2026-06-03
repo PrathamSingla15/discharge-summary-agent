@@ -3,6 +3,7 @@
 A reflection loop that learns from a simulated clinician's edits to the Part-1 draft and improves the
 agent's prompts — **without touching model weights**. The improving artifact is a versioned `PromptBook`
 (prompt overrides) + a `Playbook` (correction lessons). Full spec: [`../../design_part2.md`](../../design_part2.md).
+Project overview (Part 1 + Part 2): [`../../README.md`](../../README.md).
 
 ## Pipeline (one credit-conscious mutation)
 1. **Baseline** — reuse the existing Part-1 draft (`outputs/<patient>/discharge_summary.json`); no agent call.
